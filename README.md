@@ -1,21 +1,21 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **300 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **312 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-11-28
+- 最近同步：2026-11-29
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（19）
-- 免费服务器与 VPS Free Servers & VPS（103）
-- 免费 API 额度 Free API Credits（146）
-- 免费 AI 工具 Free AI Tools（2）
-- eSIM 与境外号码 eSIM & Global Numbers（30）
+- 免费服务器与 VPS Free Servers & VPS（104）
+- 免费 API 额度 Free API Credits（154）
+- 免费 AI 工具 Free AI Tools（4）
+- eSIM 与境外号码 eSIM & Global Numbers（31）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
 
@@ -146,6 +146,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [SingleStore](https://taofai.com/resources/singlestore) — Helios Shared 版：1 个免费集群（全 SQL 与可编程功能、监控、自助支持）… · AI 可全程代办
 - [Sandscale](https://taofai.com/resources/sandscale) — Free 层 $0/月：每月 100 唤醒 vCPU·小时、同时最多 3 台、5 GB 存储、1 个 workspace… · 需绑卡
 - [LiveTerminal](https://taofai.com/resources/liveterminal) — Lite 套餐 12 个月 $0：账户合计 4 vCPU（AMD Ryzen 9 7950X3D… · AI 可全程代办
+- [Cottage](https://taofai.com/resources/cottage) — 新账号确认邮箱后到账 $5 试用额度，免绑卡；111 个托管开源应用按个计费、按小时从预付额度扣… · 需绑卡
 
 ## 免费 API 额度
 
@@ -295,11 +296,21 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Paradev](https://taofai.com/resources/paradev) — 免费版：1 名用户、本地工作区、无限项目（本地）、桌面应用＋CLI，$0 · AI 可全程代办
 - [Isaacus](https://taofai.com/resources/isaacus) — 新用户 100 美元免费额度，添加付款方式后立即到账 · 需绑卡
 - [JetBrains Junie Lite](https://taofai.com/resources/junie-lite) — Junie Lite 免费基础模型档，每个 JetBrains 账号包含 · AI 可全程代办
+- [Microsoft Clarity](https://taofai.com/resources/microsoft-clarity) — 全部功能免费：会话录像（Session recordings）、热图（点击/滚动/区域）… · 需绑卡
+- [Apify](https://taofai.com/resources/apify) — 免费档 $0/月：每月 $5 可花在 Apify Store 的 Actor 或自己写的 Actor 上… · 需绑卡
+- [Redis Cloud](https://taofai.com/resources/redis-cloud) — 免费档 Always Free：$0、最高 30 MB、单个数据库、共享云部署、尽力而为 SLA（best-effort）… · 需邮箱验证码
+- [New Relic](https://taofai.com/resources/new-relic) — 免费档：每月 100 GB 数据摄入（data ingest）免费；基础用户（basic users）不限量免费… · 需邮箱验证码
+- [Grafana Cloud](https://taofai.com/resources/grafana-cloud) — 免费档 Always $0、免绑卡：全部 Grafana Cloud 服务可用（带用量上限）——指标（Prometheus/Mi… · 需绑卡
+- [MEGA](https://taofai.com/resources/mega) — 免费档：20 GB 端到端（零知识）加密存储，€0 永久；加密规格与付费档相同… · 需绑卡
+- [Trello](https://taofai.com/resources/trello) — 免费档包含（官网定价页明列）：无限卡片（Unlimited cards）；每个工作区最多 10 个看板… · 需绑卡
+- [Zapier](https://taofai.com/resources/zapier) — 免费档 $0/月、永久免费（Free forever）：每月 100 次任务（定价页任务档位最低档）；Zap、Tables… · 需绑卡
 
 ## 免费 AI 工具
 
 - [网易叭哥说](https://taofai.com/resources/bageshuo) — 终身免费、不限额度（官网原文口径） · AI 可全程代办
 - [Amazon Quick](https://taofai.com/resources/amazon-quick) — 免费档 $0/用户/月，限 1 位用户；索引存储 1 GB/用户（池化）；含 AI 聊天、自定义聊天智能体、深度研究、桌面应用… · 需邮箱验证码
+- [Qoder Developer Pass](https://taofai.com/resources/qoder-developer-pass) — Developer Pass Ultra：新用户/无在付订阅个人账号得 1 个月 Ultra（含 20,000 Credits）… · AI 可全程代办
+- [ASUS × Google AI 免费 3 个月](https://taofai.com/resources/asus-google-ai) — 3 个月 Google One 赠送套餐，按合格机型分档：Google AI Pro 档含 5TB 云存储… · 需绑卡
 
 ## eSIM 与境外号码
 
@@ -333,6 +344,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Jetpac Eterna](https://taofai.com/resources/jetpac-eterna) — 终身免费 eSIM：每次合资格出境行程 100 MB 流量，一年最多 4 次，行程间隔 2 个月；流量用完后 WhatsApp… · 需绑卡
 - [Horizon eSIM](https://taofai.com/resources/horizon-esim) — 免费欧洲包 1 GB（33 国共享，不是每国 1 GB） · 需邮箱验证码
 - [PrivJet](https://taofai.com/resources/privjet-esim) — 每账号 1 张免费 eSIM、1 GB 流量，覆盖 74 个国家和地区 · 需短信验证码
+- [Travelgoogoo × Visa 免费 eSIM](https://taofai.com/resources/travelgoogoo-visa-esim) — Travelgoogoo365 年度计划（持卡免费）：六大消息应用全年无限用… · 需绑卡
 
 ## 好价（限时优惠）
 
