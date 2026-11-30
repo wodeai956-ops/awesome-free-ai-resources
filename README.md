@@ -1,21 +1,21 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **312 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **323 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-11-29
+- 最近同步：2026-11-30
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（19）
-- 免费服务器与 VPS Free Servers & VPS（104）
-- 免费 API 额度 Free API Credits（154）
+- 免费服务器与 VPS Free Servers & VPS（109）
+- 免费 API 额度 Free API Credits（159）
 - 免费 AI 工具 Free AI Tools（4）
-- eSIM 与境外号码 eSIM & Global Numbers（31）
+- eSIM 与境外号码 eSIM & Global Numbers（32）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
 
@@ -59,7 +59,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Cloudflare R2](https://taofai.com/resources/cf-r2) — 每月 10 GB 存储＋100 万次 A 类操作＋1,000 万次 B 类操作免费，出站流量免费 · 需绑卡
 - [Cloudflare D1](https://taofai.com/resources/cf-d1) — Workers 免费档：每天读 500 万行、写 10 万行，总存储 5 GB，最多 10 个数据库 · 需邮箱验证码
 - [Supabase](https://taofai.com/resources/supabase) — 免费档：2 个项目，每项目 500 MB 数据库、1 GB 文件存储、5 万月活、5 GB 流量 · 需绑卡
-- [Neon](https://taofai.com/resources/neon) — 免费档：100 个项目，每项目 10 个分支；计算 0.25↔2 CU 自动伸缩
+- [Neon](https://taofai.com/resources/neon) — 免费档：100 个项目，每项目 10 个分支、每月 100 CU 小时计算、1 GB 存储；计算最高伸缩 2 CU…
 - [MongoDB Atlas M0](https://taofai.com/resources/mongodb-atlas) — M0 集群 512 MB 存储，Free forever（永久免费） · AI 可全程代办
 - [Firebase Spark](https://taofai.com/resources/firebase) — Spark 免费档：Firestore 1 GiB 存储＋每日 5 万次读… · AI 可全程代办
 - [腾讯云免费体验馆](https://taofai.com/resources/tencent-freehub) — 60+ 产品 0 元试用，含轻量应用服务器免费体验 · 需实名
@@ -147,6 +147,11 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Sandscale](https://taofai.com/resources/sandscale) — Free 层 $0/月：每月 100 唤醒 vCPU·小时、同时最多 3 台、5 GB 存储、1 个 workspace… · 需绑卡
 - [LiveTerminal](https://taofai.com/resources/liveterminal) — Lite 套餐 12 个月 $0：账户合计 4 vCPU（AMD Ryzen 9 7950X3D… · AI 可全程代办
 - [Cottage](https://taofai.com/resources/cottage) — 新账号确认邮箱后到账 $5 试用额度，免绑卡；111 个托管开源应用按个计费、按小时从预付额度扣… · 需绑卡
+- [Nomadns](https://taofai.com/resources/nomadns) — 免费账号默认 3 个 nomadns.net 子域名；每子域名可建 A… · AI 可全程代办
+- [FreeDns](https://taofai.com/resources/freedns-my) — 16 个后缀下免费申请域名（kz.ci / pvf.cc / xyz.ci / nl0.net / vc.ci / asia.c… · AI 可全程代办
+- [DeviceView](https://taofai.com/resources/deviceview) — 免费 Pilot 档 5 台设备 · AI 可全程代办
+- [Surge.sh](https://taofai.com/resources/surge-sh) — 免费档 $0：不限项目与域名、免费自定义域名＋自动证书、全球 CDN、预览部署、最近 100 个版本回滚 · 需绑卡
+- [AdGuard VPN](https://taofai.com/resources/adguard-vpn) — 免费档每月 3GB 高速流量，同时 2 台设备 · AI 可全程代办
 
 ## 免费 API 额度
 
@@ -218,6 +223,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [GitHub Copilot 学生版](https://taofai.com/resources/github-copilot-student) — Copilot Pro 免费（学生）
 - [GitHub 学生开发者包](https://taofai.com/resources/github-student-pack) — 100 多家合作方学生福利包
 - [Google AI Pro 学生计划](https://taofai.com/resources/google-ai-pro-student) — AI Pro 免费 1 年（美国）；其他支持地区学生价最高 75% off · 需绑卡
+- [Coursera 送 3 个月 Google AI Pro 试用](https://taofai.com/resources/coursera-google-ai-pro) — Google AI Pro 免费试用 3 个月 · AI 可全程代办
 - [JetBrains 学生授权](https://taofai.com/resources/jetbrains-student) — 全线专业版 IDE 免费授权
 - [Notion Education](https://taofai.com/resources/notion-education) — Plus 免费（限 1 个工作区）
 - [Perplexity Education Pro](https://taofai.com/resources/perplexity-education) — Education Pro $10/月（Pro 常规价 $20/月）
@@ -304,6 +310,10 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [MEGA](https://taofai.com/resources/mega) — 免费档：20 GB 端到端（零知识）加密存储，€0 永久；加密规格与付费档相同… · 需绑卡
 - [Trello](https://taofai.com/resources/trello) — 免费档包含（官网定价页明列）：无限卡片（Unlimited cards）；每个工作区最多 10 个看板… · 需绑卡
 - [Zapier](https://taofai.com/resources/zapier) — 免费档 $0/月、永久免费（Free forever）：每月 100 次任务（定价页任务档位最低档）；Zap、Tables… · 需绑卡
+- [IPDatum](https://taofai.com/resources/ipdatum) — 免费档免 Key 1,000 次/天；注册免费 Key 后 50,000 次/天，批量接口一次 100 个 IP · AI 可全程代办
+- [Mailpassed](https://taofai.com/resources/mailpassed) — 免费档 1 个域名；30 天报表视图，报告历史约 13 个月 · AI 可全程代办
+- [The Network Tools](https://taofai.com/resources/thenetworktools) — 49 个诊断引擎免注册全免费；免费注册档含保存监控域名、定时告警与 API Key · AI 可全程代办
+- [You.com 搜索 API](https://taofai.com/resources/you-com-api) — 免费档 Web Search API 100 次查询/天（经 MCP），默认速率限制 · AI 可全程代办
 
 ## 免费 AI 工具
 
@@ -329,6 +339,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Roamless](https://taofai.com/resources/roamless) — 按量付费，约 $1.95/GB 起（随国家浮动） · 付费
 - [Eskimo](https://taofai.com/resources/eskimo) — 注册填码得 500 MB 全球流量（全球包覆盖 111 个国家和地区）
 - [Nomad eSIM 免费 1GB 试用](https://taofai.com/resources/nomad-esim) — 新用户免费 1GB 试用流量 · AI 可全程代办
+- [Almond eSIM 新注册送 1GB](https://taofai.com/resources/almond-esim) — 新注册送日本国内免费 1GB＋初回 20% OFF 券 · 需邮箱验证码
 - [GigSky 免费试用 eSIM](https://taofai.com/resources/gigsky) — 免费试用 100MB（欧洲目的地 500MB） · AI 可全程代办
 - [SoSIM 香港储值卡](https://taofai.com/resources/sosim) — 开卡含 30 天 50GB 本地流量 + 1500 分钟通话 · 需实名
 - [3HK DIY 储值卡](https://taofai.com/resources/three-hk-diy) — 365 天年包：大湾区 45GB / 亚太 12GB / 全球 35GB · 需实名
