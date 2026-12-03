@@ -1,20 +1,20 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **334 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **341 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-02
+- 最近同步：2026-12-04
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（19）
 - 免费服务器与 VPS Free Servers & VPS（109）
-- 免费 API 额度 Free API Credits（169）
-- 免费 AI 工具 Free AI Tools（6）
+- 免费 API 额度 Free API Credits（175）
+- 免费 AI 工具 Free AI Tools（7）
 - eSIM 与境外号码 eSIM & Global Numbers（31）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -155,6 +155,9 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 
 ## 免费 API 额度
 
+- [Fish Audio](https://taofai.com/resources/fish-audio) — Free Tier 每月 8,000 credits（约最多 7 分钟生成） · 需邮箱验证码
+- [ScaleDown](https://taofai.com/resources/scaledown) — 起步免费 50M tokens（四模型共享）；超出后 $0.05 / 1M tokens · 需邮箱验证码
+- [天翼AI开放平台（TeleAI）](https://taofai.com/resources/teleai) — 活动免费领取 10 亿 Tokens（官网首页活动横幅口径） · 需实名
 - [免费 API 怎么选](https://taofai.com/resources/free-api-compare) — 智谱 GLM-4.7-Flash 输入输出免费；魔搭每天 250 魔粒；硅基流动新用户 2000 万 Tokens…
 - [智谱 GLM](https://taofai.com/resources/zhipu) — 新用户资源包：GLM-5.3-Flash 1500 万 tokens＋FlashX 300 万（至 2026-12-15）… · 需短信验证码
 - [Google AI Studio](https://taofai.com/resources/google-ai-studio) — 免费档：部分模型输入输出免费，有速率限制（按项目计）
@@ -259,7 +262,6 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Zoho Zia Agent Studio](https://taofai.com/resources/zoho-zia-agents) — Zoho 托管模型每月免费 Token：Standard 档 30M tokens/月（Qwen 14B… · AI 可全程代办
 - [Boson AI](https://taofai.com/resources/boson-ai) — 新账户 $10 free trial credit（官方文档口径）；Higgs TTS 3 $0.015/1K 字符… · 需绑卡
 - [移动云 MoMA](https://taofai.com/resources/mobile-cloud-moma) — 每位用户 2500 万 Token 免费额度（同一身份下所有账户合计限领一次）；限流 3000 Token/分钟 · 需绑卡
-- [Swarms Cloud](https://taofai.com/resources/swarms-cloud) — 新账户 $15 starting credits（黑五活动加码；日常口径为新账户 $5 免费额度） · 需绑卡
 - [Claude Team 科学家计划](https://taofai.com/resources/claude-scientists) — Standard 席位 $0/月、Premium 席位 $15/月（优惠 12 个月）；每组 1–25 席 · 需绑卡
 - [Regolo.ai](https://taofai.com/resources/regolo) — 新用户免费试用 30 天：全核心模型每天 100 万 Tokens · AI 可全程代办
 - [Modulate](https://taofai.com/resources/modulate) — 新户 1000 credits（转写约 400 小时） · AI 可全程代办
@@ -324,9 +326,14 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Novu](https://taofai.com/resources/novu) — 免费档 $0/月、免绑卡：每月 10,000 次工作流运行（workflow runs）；全渠道（Email、In-app… · 需绑卡
 - [Pusher Channels](https://taofai.com/resources/pusher) — 免费 Sandbox $0：每天 200,000 条消息；并发连接上限 100；标准支持（文档、教程、平台监控、邮件尽力响应）… · 需邮箱验证码
 - [Cal.com](https://taofai.com/resources/cal-com) — 个人免费档 $0（Free forever）：1 个用户；不限预约链接（links）与关联日历数量；邮件与短信通知… · 需邮箱验证码
+- [Amplitude](https://taofai.com/resources/amplitude) — 免费档 $0/月：每月 200 万事件（2M Events/month）；席位不限；含产品分析、会话回放、特性标志（不限量）… · 需绑卡
+- [Mixpanel](https://taofai.com/resources/mixpanel) — 免费档 $0/月永久免费：每月 100 万事件；10K 次会话回放/月；席位不限；已保存报表不限量；特性标志最多 10 个… · 需邮箱验证码
+- [Formspree](https://taofai.com/resources/formspree) — 免费档 $0/月：每月 50 次提交（50 submissions/mo）；表单不限量、项目不限量… · 需邮箱验证码
+- [PDFgear](https://taofai.com/resources/pdfgear) — PDF 阅读、编辑、转换、合并、签名等功能完全免费；在线工具免注册即用 · AI 可全程代办
 
 ## 免费 AI 工具
 
+- [Proton Pass Basic](https://taofai.com/resources/proton-pass-basic) — Pass Basic $0，1–30 名用户；无限登录项、笔记与卡片 · AI 可全程代办
 - [网易叭哥说](https://taofai.com/resources/bageshuo) — 终身免费、不限额度（官网原文口径） · AI 可全程代办
 - [Amazon Quick](https://taofai.com/resources/amazon-quick) — 免费档 $0/用户/月，限 1 位用户；索引存储 1 GB/用户（池化）；含 AI 聊天、自定义聊天智能体、深度研究、桌面应用… · 需邮箱验证码
 - [Qoder Developer Pass](https://taofai.com/resources/qoder-developer-pass) — Developer Pass Ultra：新用户/无在付订阅个人账号得 1 个月 Ultra（含 20,000 Credits）… · AI 可全程代办
@@ -346,7 +353,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [VOXI 英国保号卡](https://taofai.com/resources/voxi) — SIM-only 30 天滚动套餐 £10 起（英国本地无限通话短信＋流量档位，£10–£35 多档）；退出套餐后转按量付费… · 需绑卡
 - [esim.gg 爱沙尼亚保号卡（乌龟卡）](https://taofai.com/resources/esim-gg) — 号码 €2.99 一次性，开通时预充少量余额（约 €1 起）；全球接收短信免费；中国流量 €4.7/GB… · 付费
 - [易博通 eSender 香港号](https://taofai.com/resources/esender) — 香港虚拟号 30 天 HK$18 / 90 天 HK$38 / 360 天 HK$98；接收短信免费… · 需绑卡
-- [Firsty](https://taofai.com/resources/firsty) — 看广告得流量：每条广告 20 MB，每天上限 360 MB，余额上限 240 MB，最高速率 1 Mbps · 需短信验证码
+- [Firsty](https://taofai.com/resources/firsty) — 看广告得流量：每条广告 20 MB，每天上限 360 MB，余额上限 200 MB，最高速率 1 Mbps · 需短信验证码
 - [Eskimo](https://taofai.com/resources/eskimo) — 注册填码得 500 MB 全球流量（全球包覆盖 126 个国家和地区）
 - [Nomad eSIM 免费 1GB 试用](https://taofai.com/resources/nomad-esim) — 新用户免费 1GB 试用流量 · AI 可全程代办
 - [Almond eSIM 新注册送 1GB](https://taofai.com/resources/almond-esim) — 新注册送日本国内免费 1GB＋初回 20% OFF 券 · 需邮箱验证码
