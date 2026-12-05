@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **341 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **357 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-04
+- 最近同步：2026-12-05
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（19）
-- 免费服务器与 VPS Free Servers & VPS（109）
-- 免费 API 额度 Free API Credits（175）
+- 免费服务器与 VPS Free Servers & VPS（113）
+- 免费 API 额度 Free API Credits（177）
 - 免费 AI 工具 Free AI Tools（7）
 - eSIM 与境外号码 eSIM & Global Numbers（31）
 
@@ -152,6 +152,10 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [AdGuard VPN](https://taofai.com/resources/adguard-vpn) — 免费档每月 3GB 高速流量，同时 2 台设备 · AI 可全程代办
 - [Appwrite](https://taofai.com/resources/appwrite) — 免费档 $0：最多 2 个项目（共享资源）、1 名成员；每月 5 GB 带宽、2 GB 存储、75 万次函数执行… · 需邮箱验证码
 - [switched.cloud](https://taofai.com/resources/switched-cloud) — 账户共享配额 400% CPU、12 GB 内存、50 GB 存储（与同账号 plugged.host 服务共享）… · AI 可全程代办
+- [FreeDNS (afraid.org)](https://taofai.com/resources/freedns-afraid) — 免费子域名托管＋动态/静态 DNS＋Web 转发… · 需邮箱验证码
+- [Noxc](https://taofai.com/resources/noxc) — 在公共域名（首推 noxc.uk，另有 meoy.top、v-1.top 列于官网页脚）下免费注册子域名… · AI 可全程代办
+- [DNSHE](https://taofai.com/resources/dnshe) — 免费域名注册（官网开放后缀 de5.net / us.ci / cc.cd / bot.cd 等，更多后缀登录控制台查看）… · AI 可全程代办
+- [MongoDB 学生包](https://taofai.com/resources/mongodb-student-pack) — $50 Atlas 积分＋免费 MongoDB 认证一次（官网称认证价值 $150，合计 $200 of Benefits）
 
 ## 免费 API 额度
 
@@ -330,6 +334,8 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Mixpanel](https://taofai.com/resources/mixpanel) — 免费档 $0/月永久免费：每月 100 万事件；10K 次会话回放/月；席位不限；已保存报表不限量；特性标志最多 10 个… · 需邮箱验证码
 - [Formspree](https://taofai.com/resources/formspree) — 免费档 $0/月：每月 50 次提交（50 submissions/mo）；表单不限量、项目不限量… · 需邮箱验证码
 - [PDFgear](https://taofai.com/resources/pdfgear) — PDF 阅读、编辑、转换、合并、签名等功能完全免费；在线工具免注册即用 · AI 可全程代办
+- [Landbase](https://taofai.com/resources/landbase) — 新账号 1,000 免费积分（官网定价页明示 No credit card required）；官网称数据集 800M+ 人… · 需绑卡
+- [ctlogs.dev](https://taofai.com/resources/ctlogs) — 免费 Key 每月 10,000 积分（/v1/org 计 10 积分/次，其余方法 1 积分/次），100 次/小时… · AI 可全程代办
 
 ## 免费 AI 工具
 
