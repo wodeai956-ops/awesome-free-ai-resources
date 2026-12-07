@@ -1,19 +1,20 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **361 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **365 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-06
+- 最近同步：2026-12-07
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（19）
-- 免费服务器与 VPS Free Servers & VPS（114）
+- 免费服务器与 VPS Free Servers & VPS（115）
 - 免费 API 额度 Free API Credits（178）
+- 免费 AI 工具 Free AI Tools（1）
 - eSIM 与境外号码 eSIM & Global Numbers（31）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -46,6 +47,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Weeny](https://taofai.com/resources/weeny) — 1 vCPU / 1GB 内存；先 7 天 4GB 试用 · 需邮箱验证码
 - [serv00](https://taofai.com/resources/serv00) — 3GB SSD、不限流量、512MB 内存、SSH · 需邮箱验证码
 - [Oracle Cloud Always Free](https://taofai.com/resources/oracle) — Always Free 长期免费：AMD 与 Arm Ampere A1 计算、块存储、对象存储等… · 需绑卡
+- [TotHost](https://taofai.com/resources/tothost-free-trial) — 免费试用 1–3 天，最高 2 核 2G 配置（以工单批复为准） · 需绑卡
 - [GitHub Codespaces](https://taofai.com/resources/github-codespaces) — 个人账号每月免费 120 小时计算时长 + 15 GB-月存储（官方文档口径） · AI 可全程代办
 - [Cloudflare Workers](https://taofai.com/resources/cloudflare-workers) — 免费档：每天 10 万次请求，单次调用 10 毫秒 CPU 时间；KV、D1 也有免费额度 · 需邮箱验证码
 - [Daytona](https://taofai.com/resources/daytona) — $200 免费算力额度（定价页明文：$200 in free compute included） · 需邮箱验证码
@@ -337,6 +339,10 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Landbase](https://taofai.com/resources/landbase) — 新账号 1,000 免费积分（官网定价页明示 No credit card required）；官网称数据集 800M+ 人… · 需绑卡
 - [ctlogs.dev](https://taofai.com/resources/ctlogs) — 免费 Key 每月 10,000 积分（/v1/org 计 10 积分/次，其余方法 1 积分/次），100 次/小时… · AI 可全程代办
 - [Nango](https://taofai.com/resources/nango) — 免费档 $0/月：10 个连接、10 小时/月计算、10GB/月流量；含 API 与 MCP 授权… · 需邮箱验证码
+
+## 免费 AI 工具
+
+- [Manus](https://taofai.com/resources/manus-mexico-credits) — 活动期间领 100,000 积分（一次性） · AI 可全程代办
 
 ## eSIM 与境外号码
 
