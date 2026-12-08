@@ -1,20 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **365 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **373 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-07
+- 最近同步：2026-12-08
 
 ## 目录
 
-- 免费 GPU 算力 Free GPU（19）
-- 免费服务器与 VPS Free Servers & VPS（115）
-- 免费 API 额度 Free API Credits（178）
-- 免费 AI 工具 Free AI Tools（1）
+- 免费 GPU 算力 Free GPU（20）
+- 免费服务器与 VPS Free Servers & VPS（114）
+- 免费 API 额度 Free API Credits（184）
 - eSIM 与境外号码 eSIM & Global Numbers（31）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -40,6 +39,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [AutoDL](https://taofai.com/resources/autodl) — 新用户注册立送 30 天会员（官方福利页口径）；代金券活动以官网为准 · AI 可全程代办
 - [ONcompute（Ocean Network）](https://taofai.com/resources/oncompute-subsidy) — 一次性 $7.30 免费额度；之后每周 50% 消费补贴、上限 $10（首日合计可用 $17.30） · 需邮箱验证码
 - [Anyscale $100 新手额度](https://taofai.com/resources/anyscale) — 新账号一次性 $100 Anyscale Credits（挂在组织上，注册自动到账） · 需绑卡
+- [AceCloud](https://taofai.com/resources/acecloud) — 新用户免费额度（Free Credits）：官方计费文档确认注册后下首个项目订单时自动到账、先于钱包余额抵扣… · 需绑卡
 
 ## 免费服务器与 VPS
 
@@ -138,7 +138,6 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Proton VPN](https://taofai.com/resources/proton-vpn) — 不限流量的 VPN 连接，可连 10 个国家的服务器（随机分配），同时在线 1 台设备 · 需邮箱验证码
 - [PythonAnywhere](https://taofai.com/resources/pythonanywhere) — 1 个 Web 应用、1 个 Web worker、最多 2 个控制台、512 MB 私有文件存储、每天 100 CPU 秒… · 需邮箱验证码
 - [VPSFree.io](https://taofai.com/resources/vpsfree) — 免费档 1 台：1 vCPU（AMD EPYC 7402P 的 30% 算力）、192MB 内存＋64MB swap… · 需绑卡
-- [Vyce.cloud](https://taofai.com/resources/vyce) — 免费档 Vps-Mini：1 vCore、2GB 内存、6GB 硬盘、独立 IPv6、开放端口、完整 root SSH · AI 可全程代办
 - [HYEHOST](https://taofai.com/resources/hyehost) — 免费 Bot 托管档：128MB 内存、512MB 存储、10 Mbps 带宽、1 个 NAT 端口、独立 IPv6 · AI 可全程代办
 - [Civo](https://taofai.com/resources/civo) — 新用户 $250 免费额度，可用于 Kubernetes、云主机、GPU 等全平台产品 · 需绑卡
 - [Beacon.host](https://taofai.com/resources/beacon-host) — 免费账户：站点不限数量、永不过期；全部站点共 10GB 存储（单站 10GB/10000 个文件、单文件最大 5GB）… · AI 可全程代办
@@ -339,10 +338,12 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Landbase](https://taofai.com/resources/landbase) — 新账号 1,000 免费积分（官网定价页明示 No credit card required）；官网称数据集 800M+ 人… · 需绑卡
 - [ctlogs.dev](https://taofai.com/resources/ctlogs) — 免费 Key 每月 10,000 积分（/v1/org 计 10 积分/次，其余方法 1 积分/次），100 次/小时… · AI 可全程代办
 - [Nango](https://taofai.com/resources/nango) — 免费档 $0/月：10 个连接、10 小时/月计算、10GB/月流量；含 API 与 MCP 授权… · 需邮箱验证码
-
-## 免费 AI 工具
-
-- [Manus](https://taofai.com/resources/manus-mexico-credits) — 活动期间领 100,000 积分（一次性） · AI 可全程代办
+- [Ristria](https://taofai.com/resources/ristria) — Free 档每月 1,500 积分（每月续发）；搜索 1 积分/次，深度研究与抓取按端点计 3–5 积分 · AI 可全程代办
+- [Perceptlayer](https://taofai.com/resources/perceptlayer) — 注册一次性赠送 100 免费积分；成功调用 1 积分/次，失败调用不计费 · 需邮箱验证码
+- [Requesty](https://taofai.com/resources/requesty) — Free 档每天 200 次请求（仅限免费模型）；候选线索另称上限 20 次/分钟，官方定价页未直接标明 · 需绑卡
+- [Agenta](https://taofai.com/resources/agenta) — 注册送 500 积分（新组织一次性）；另每月最多 10 天、每天 75 免费积分；2 并发任务、1 项目、2 成员 · 需绑卡
+- [PolyAI](https://taofai.com/resources/polyai) — Platform 平台档 $20 免费起始额度，含 10 路并发通话；语音按分钟计费（候选线索记 9.5c+/分钟… · AI 可全程代办
+- [Nous Portal](https://taofai.com/resources/nous-portal) — 免费模型 2 款：Tinsel Alpha（stealth/tinsel-alpha）… · 需绑卡
 
 ## eSIM 与境外号码
 
