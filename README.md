@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **373 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **380 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-08
+- 最近同步：2026-12-09
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（20）
-- 免费服务器与 VPS Free Servers & VPS（114）
-- 免费 API 额度 Free API Credits（184）
+- 免费服务器与 VPS Free Servers & VPS（115）
+- 免费 API 额度 Free API Credits（190）
 - eSIM 与境外号码 eSIM & Global Numbers（31）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -157,6 +157,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [DNSHE](https://taofai.com/resources/dnshe) — 免费域名注册（官网开放后缀 de5.net / us.ci / cc.cd / bot.cd 等，更多后缀登录控制台查看）… · AI 可全程代办
 - [MongoDB 学生包](https://taofai.com/resources/mongodb-student-pack) — $50 Atlas 积分＋免费 MongoDB 认证一次（官网称认证价值 $150，合计 $200 of Benefits）
 - [CreateOS Sandbox](https://taofai.com/resources/createos-sandbox) — 新账号 500 免费 credits（官网产品页口径 New accounts start with 500 free cred… · 需绑卡
+- [wwxx.uk 免费二级域名](https://taofai.com/resources/wwxx-free-domain) — 免费注册 .wwxx.uk / .kk5.uk 二级域名（官网未明示每账号数量上限，以控制台为准） · 需邮箱验证码
 
 ## 免费 API 额度
 
@@ -344,6 +345,12 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Agenta](https://taofai.com/resources/agenta) — 注册送 500 积分（新组织一次性）；另每月最多 10 天、每天 75 免费积分；2 并发任务、1 项目、2 成员 · 需绑卡
 - [PolyAI](https://taofai.com/resources/polyai) — Platform 平台档 $20 免费起始额度，含 10 路并发通话；语音按分钟计费（候选线索记 9.5c+/分钟… · AI 可全程代办
 - [Nous Portal](https://taofai.com/resources/nous-portal) — 免费模型 2 款：Tinsel Alpha（stealth/tinsel-alpha）… · 需绑卡
+- [AssetFeed](https://taofai.com/resources/assetfeed) — 免费档含 100 credits；模型按量计价示例：重排 1 credit/55,000 tokens（Free 档 1/13,… · AI 可全程代办
+- [Crystal Ball Markets Rates API](https://taofai.com/resources/crystalball-rates-api) — 免费、免注册：quotes/exchange-rates/gold 三份 JSON；官方口径文件每分钟刷新… · AI 可全程代办
+- [PlanVortex](https://taofai.com/resources/planvortex) — Free 0 € 永久免费、免卡：2 个连接账号、不限量发布、日历与指标（官网首页 2026-12-09 直拉实读… · AI 可全程代办
+- [TradingCalendars](https://taofai.com/resources/tradingcalendars) — Free $0/月：注册得免费 API key… · 需邮箱验证码
+- [textbee.dev](https://taofai.com/resources/textbee) — Free $0/月、免卡：1 台活跃设备、每天最多 50 条、每月 300 条… · AI 可全程代办
+- [Checkmeup](https://taofai.com/resources/checkmeup) — Hobby 免费：10 个监控项、5 分钟检查间隔、六类监控全开（官网 2026-12-09 直拉实读）… · AI 可全程代办
 
 ## eSIM 与境外号码
 
