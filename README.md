@@ -1,6 +1,6 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **386 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **393 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
@@ -12,8 +12,8 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 ## 目录
 
 - 免费 GPU 算力 Free GPU（20）
-- 免费服务器与 VPS Free Servers & VPS（118）
-- 免费 API 额度 Free API Credits（191）
+- 免费服务器与 VPS Free Servers & VPS（119）
+- 免费 API 额度 Free API Credits（196）
 - eSIM 与境外号码 eSIM & Global Numbers（31）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -81,7 +81,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Kamatera 免费试用](https://taofai.com/resources/kamatera) — 最高 $100 云服务：1 台服务器 + 1TB 块存储 + 1TB 流量（30 天） · 需绑卡
 - [UpCloud 免费试用](https://taofai.com/resources/upcloud) — 标准试用 7 天（上限 2 核 4G / 180GB）；活动期 30 天 + $500 额度 · 需绑卡
 - [Render 免费档](https://taofai.com/resources/render) — 免费 Web 服务 512MB / 0.1 CPU；每月 750 实例小时；PostgreSQL 1GB · AI 可全程代办
-- [Railway 免费试用](https://taofai.com/resources/railway) — $5 一次性试用额度，与 30 天先到先止（Limited Trial）；试用后转 Free 计划… · 需邮箱验证码
+- [Railway 免费档＋试用](https://taofai.com/resources/railway) — 常设 Free 档每月 $5 资源额度（不结转，1 个项目/最多 3 个服务，单服务最高 1 vCPU/0.5 GB… · 需邮箱验证码
 - [免费 VPS 怎么选](https://taofai.com/resources/free-vps-compare) — 长期免费：Oracle Always Free；Cloady 出站 10GB/月；serv00 3GB SSD 不限流量…
 - [Deno Deploy](https://taofai.com/resources/deno-deploy) — Free 档 $0：每月 100 万请求、20 GiB 出口流量、10 小时主动 CPU、KV 存储 1 GiB · AI 可全程代办
 - [DigitalOcean](https://taofai.com/resources/digitalocean) — 新用户 $200 赠金，覆盖全部基础设施服务（云服务器、GPU、托管数据库、Kubernetes 等） · 需绑卡
@@ -161,6 +161,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [wwxx.uk 免费二级域名](https://taofai.com/resources/wwxx-free-domain) — 免费注册 .wwxx.uk / .kk5.uk 二级域名（官网未明示每账号数量上限，以控制台为准） · 需邮箱验证码
 - [GratisVPS](https://taofai.com/resources/gratisvps) — 免费套餐 1 台 KVM VPS：2 vCPU、2 GB 内存、40 GB NVMe、每月 5 TB 流量… · 需邮箱验证码
 - [腾讯云 OpenClaw 迁移活动](https://taofai.com/resources/tencent-openclaw) — 免费领取 1 个月 OpenClaw 云服务器（AI 型套餐，内含模型使用额度）；数据迁移成功后可再领取 3 个月免费续期 · AI 可全程代办
+- [Natbox](https://taofai.com/resources/natbox) — 免费试用一个月：256MB RAM、0.5 共享核、3GB SSD、100GB 流量 · 需邮箱验证码
 
 ## 免费 API 额度
 
@@ -330,7 +331,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Ably](https://taofai.com/resources/ably) — 免费档 $0/月：最多 500 MAU（月活跃用户）；消息留存 1 个月；社区与邮件支持（尽力而为）；受平台公平使用政策约束… · 需邮箱验证码
 - [Mailchimp](https://taofai.com/resources/mailchimp) — 免费档 $0/月：最多 250 个联系人（官网定价页口径：Under 250 contacts? It's free）… · 需邮箱验证码
 - [Make](https://taofai.com/resources/make) — 免费档 $0/月：每月 1,000 credits（官网现行计费单位，多数模块动作 1 次＝1 credit）… · 需邮箱验证码
-- [Forgent3D STL 转 STEP](https://taofai.com/resources/forgent-stl-to-step) — STL 转 STEP 转换与原样 STEP 下载免费、免登录，无账号要求 · AI 可全程代办
+- [Forgent3D STL 转 STEP](https://taofai.com/resources/forgent-stl-to-step) — STL 转 STEP 转换免费、免登录；STEP 下载每月前 3 个文件免费、免登录，超出需登录… · AI 可全程代办
 - [Nhost](https://taofai.com/resources/nhost) — 免费 Starter $0/月：限 1 个项目；1 GB 数据库（Postgres）；1 GB 文件存储；5 GB 出口流量… · 需邮箱验证码
 - [Novu](https://taofai.com/resources/novu) — 免费档 $0/月、免绑卡：每月 10,000 次工作流运行（workflow runs）；全渠道（Email、In-app… · 需绑卡
 - [Pusher Channels](https://taofai.com/resources/pusher) — 免费 Sandbox $0：每天 200,000 条消息；并发连接上限 100；标准支持（文档、教程、平台监控、邮件尽力响应）… · 需邮箱验证码
@@ -346,6 +347,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Perceptlayer](https://taofai.com/resources/perceptlayer) — 注册一次性赠送 100 免费积分；成功调用 1 积分/次，失败调用不计费 · 需邮箱验证码
 - [Requesty](https://taofai.com/resources/requesty) — Free 档每天 200 次请求（仅限免费模型）；候选线索另称上限 20 次/分钟，官方定价页未直接标明 · 需绑卡
 - [Agenta](https://taofai.com/resources/agenta) — 注册送 500 积分（新组织一次性）；另每月最多 10 天、每天 75 免费积分；2 并发任务、1 项目、2 成员 · 需绑卡
+- [LandingAI](https://taofai.com/resources/landingai) — 注册送 1,000 免费积分（Explore 档一次性）；官方标价 $1＝100 积分，约值 $10 · 需绑卡
 - [PolyAI](https://taofai.com/resources/polyai) — Platform 平台档 $20 免费起始额度，含 10 路并发通话；语音按分钟计费（候选线索记 9.5c+/分钟… · AI 可全程代办
 - [Nous Portal](https://taofai.com/resources/nous-portal) — 免费模型 2 款：Tinsel Alpha（stealth/tinsel-alpha）… · 需绑卡
 - [AssetFeed](https://taofai.com/resources/assetfeed) — 免费档含 100 credits；模型按量计价示例：重排 1 credit/55,000 tokens（Free 档 1/13,… · AI 可全程代办
@@ -355,6 +357,10 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [textbee.dev](https://taofai.com/resources/textbee) — Free $0/月、免卡：1 台活跃设备、每天最多 50 条、每月 300 条… · AI 可全程代办
 - [Checkmeup](https://taofai.com/resources/checkmeup) — Hobby 免费：10 个监控项、5 分钟检查间隔、六类监控全开（官网 2026-12-09 直拉实读）… · AI 可全程代办
 - [Monid 免费 API](https://taofai.com/resources/monid-freeapi) — 免费层：Reddit/TikTok/YouTube 数据接口 $0 调用，每小时 50 次… · AI 可全程代办
+- [VLM Run](https://taofai.com/resources/vlm-run) — 新账号 $10 免费注册余额（Starter $0/月按量计费） · AI 可全程代办
+- [JigsawStack](https://taofai.com/resources/jigsawstack) — 免费版每月 100 万 token，全部模型开放 · AI 可全程代办
+- [Steel](https://taofai.com/resources/steel) — Launch 档一次性 $30 免费额度（$0/月档） · 需绑卡
+- [Oya](https://taofai.com/resources/oya) — 注册 $5 额度＋连接 GitHub 再送 $5，合计 $10 · AI 可全程代办
 
 ## eSIM 与境外号码
 
