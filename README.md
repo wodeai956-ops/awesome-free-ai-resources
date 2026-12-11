@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **393 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **401 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-10
+- 最近同步：2026-12-11
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（20）
 - 免费服务器与 VPS Free Servers & VPS（119）
-- 免费 API 额度 Free API Credits（196）
+- 免费 API 额度 Free API Credits（204）
 - eSIM 与境外号码 eSIM & Global Numbers（31）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -195,6 +195,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Amazon Bedrock AgentCore 网络搜索](https://taofai.com/resources/bedrock-agentcore-search) — 每月前 5,000 次网络搜索免费（组织内全部账号共享）；超出按 $7/1,000 次计费 · 需绑卡
 - [百川大模型开放平台](https://taofai.com/resources/baichuan) — 新注册用户赠送金 ¥80（约合 Baichuan2-Turbo 1,000 万 tokens） · 需绑卡
 - [Fireworks AI](https://taofai.com/resources/fireworks-ai) — 新账户 $1 体验额度，免费阶段限速 10 RPM · 需绑卡
+- [Asari AI](https://taofai.com/resources/asari-ai) — $100 免费推理额度，名额有限（官网原文：Limited spots available through Dec 31） · 需绑卡
 - [Voyage AI](https://taofai.com/resources/voyage-ai) — 当前一代每个模型 2 亿免费 tokens（嵌入 voyage-4 系、重排 rerank-3 系等）… · AI 可全程代办
 - [Upstage Solar](https://taofai.com/resources/upstage) — 新账户 $10 额度 · AI 可全程代办
 - [AI21 Labs](https://taofai.com/resources/ai21) — 新账户 $10 试用额度 · AI 可全程代办
@@ -361,6 +362,13 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [JigsawStack](https://taofai.com/resources/jigsawstack) — 免费版每月 100 万 token，全部模型开放 · AI 可全程代办
 - [Steel](https://taofai.com/resources/steel) — Launch 档一次性 $30 免费额度（$0/月档） · 需绑卡
 - [Oya](https://taofai.com/resources/oya) — 注册 $5 额度＋连接 GitHub 再送 $5，合计 $10 · AI 可全程代办
+- [Pipedream](https://taofai.com/resources/pipedream) — 免费档 $0、免绑卡：开发环境开放全部功能（Every feature, in development）；3,000+ 连接器… · 需绑卡
+- [Inngest](https://taofai.com/resources/inngest) — 免费档 $0/月、免绑卡：每月 50,000 次执行（executions）；500,000 个事件接入/月… · 需绑卡
+- [Forminit](https://taofai.com/resources/forminit) — Free 免费：250 次提交/月、1 个表单、100 MB 文件存储… · 需绑卡
+- [APIVerve](https://taofai.com/resources/apiverve) — Free 免费：200 credits/月、免绑卡… · AI 可全程代办
+- [IPGeolocation.io](https://taofai.com/resources/ipgeolocation) — Free 免费：1,000 credits/天（每日 00:00 UTC 重置）、免绑卡… · AI 可全程代办
+- [Onyxcine PDF API](https://taofai.com/resources/onyxcine-pdf) — Free 免费：50 次渲染/月、免绑卡（官网产品页 2026-12-11 直拉实读）；官网口径渲染失败自动退回 credit · AI 可全程代办
+- [CostWindow](https://taofai.com/resources/costwindow) — Free 免费 £0：2 个进程追踪、全部功能开放、免绑卡（官网 2026-12-11 直拉实读）… · AI 可全程代办
 
 ## eSIM 与境外号码
 
