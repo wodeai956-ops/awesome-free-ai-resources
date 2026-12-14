@@ -1,6 +1,6 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **623 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **627 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
@@ -13,10 +13,10 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 
 - 免费 GPU 算力 Free GPU（25）
 - 免费服务器与 VPS Free Servers & VPS（166）
-- 免费 API 额度 Free API Credits（262）
+- 免费 API 额度 Free API Credits（263）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
-> 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
+> 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
 
 ## 免费 GPU 算力
 
@@ -479,6 +479,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Hookdeck](https://taofai.com/resources/hookdeck) — Free Developer 计划：每月 10,000 events（超量继续接收） · AI 可全程代办
 - [Svix](https://taofai.com/resources/svix) — Free $0：每月最高 50k messages，50 messages/秒，7 天 payload 保留 · 需绑卡
 - [ScreenshotOne](https://taofai.com/resources/screenshotone) — 试用额度：100 free screenshots（全功能试用，一次性） · 需绑卡
+- [Dotslug](https://taofai.com/resources/dotslug) — Free 档 $0/forever：注册送 100 free units、单批最多 5 个名字… · 需绑卡
 
 ## eSIM 与境外号码
 
@@ -531,4 +532,4 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 
 ## 关于
 
-领了么（taofai.com）是一个专收录免费资源的中文站点：只收官方有明确免费口径的资源，逐条核实、标注日期，失效即下架。本清单是它的 GitHub 镜像门面。
+AI指南站（taofai.com）是一个专收录免费资源的中文站点：只收官方有明确免费口径的资源，逐条核实、标注日期，失效即下架。本清单是它的 GitHub 镜像门面。
