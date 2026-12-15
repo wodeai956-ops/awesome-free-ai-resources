@@ -16,7 +16,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - 免费 API 额度 Free API Credits（268）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
-> 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
+> 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
 
 ## 免费 GPU 算力
 
@@ -536,4 +536,4 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 
 ## 关于
 
-领了么（taofai.com）是一个专收录免费资源的中文站点：只收官方有明确免费口径的资源，逐条核实、标注日期，失效即下架。本清单是它的 GitHub 镜像门面。
+AI指南站（taofai.com）是一个专收录免费资源的中文站点：只收官方有明确免费口径的资源，逐条核实、标注日期，失效即下架。本清单是它的 GitHub 镜像门面。
