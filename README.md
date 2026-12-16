@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **633 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **638 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-15
+- 最近同步：2026-12-16
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（25）
-- 免费服务器与 VPS Free Servers & VPS（165）
-- 免费 API 额度 Free API Credits（268）
+- 免费服务器与 VPS Free Servers & VPS（168）
+- 免费 API 额度 Free API Credits（270）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -106,7 +106,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [腾讯云云+校园学生机](https://taofai.com/resources/tencent-campus) — 轻量服务器免费领（学生）
 - [IONOS Cloud](https://taofai.com/resources/ionos) — 新用户 $200 起始试用额度，有效期 30 天 · 需绑卡
 - [StackBlitz](https://taofai.com/resources/stackblitz) — 免费 Personal 计划：无限公开项目与 GitHub 仓库（官方定价页口径） · AI 可全程代办
-- [Altare](https://taofai.com/resources/altare) — 团队共享资源池：6 GiB 内存 / 150% CPU / 10 GiB 磁盘（最多开 4 台共享）。另含 10 GB 对象存储… · 需邮箱验证码
+- [Altare](https://taofai.com/resources/altare) — 团队共享资源池：4 GiB 内存 / 125% CPU / 15 GiB 磁盘（默认 1 个服务器位… · 需邮箱验证码
 - [Abasthan](https://taofai.com/resources/abasthan) — 首个应用 Free 计划 $0（永久免费档）；新账号另送 $3 欢迎余额试付费计划 · 需邮箱验证码
 - [E2B](https://taofai.com/resources/e2b) — Hobby 计划新用户一次性 $100 用量额度 · 需绑卡
 - [ADE Cloud](https://taofai.com/resources/ade-cloud) — 免费档每月 100 小时云电脑时长（Small 机型计 1 倍），12 GB 磁盘，电脑数量不限共享时长 · AI 可全程代办
@@ -168,6 +168,9 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [wwxx.uk 免费二级域名](https://taofai.com/resources/wwxx-free-domain) — 免费注册 .wwxx.uk / .kk5.uk 二级域名（官网未明示每账号数量上限，以控制台为准） · 需邮箱验证码
 - [GratisVPS](https://taofai.com/resources/gratisvps) — 免费套餐 1 台 KVM VPS：2 vCPU、2 GB 内存、40 GB NVMe、每月 5 TB 流量… · 需邮箱验证码
 - [Northwest 免费域名](https://taofai.com/resources/northwest-free-domain) — 每个账号第一个域名免费（价值上限 $25）；留在平台期间每年续费免费 · AI 可全程代办
+- [Azure 学生版](https://taofai.com/resources/azure-students) — $100 额度（12 个月内用）＋20 多种热门服务 12 个月每月免费量（B1s、B2pts v2… · 需绑卡
+- [Simafri](https://taofai.com/resources/simafri) — 0.5 vCPU / 512 MB 内存（另 1 GB swap）/ 5 GB NVMe SSD，root SSH… · AI 可全程代办
+- [ASCS Cloud](https://taofai.com/resources/ascs-cloud) — 免费档 micro 容器：1 vCPU（Xeon E5 2650 v0）/ 512 MB 内存 / 16 GB SSD… · AI 可全程代办
 - [腾讯云 OpenClaw 迁移活动](https://taofai.com/resources/tencent-openclaw) — 免费领取 1 个月 OpenClaw 云服务器（AI 型套餐，内含模型使用额度）；数据迁移成功后可再领取 3 个月免费续期 · AI 可全程代办
 - [Natbox](https://taofai.com/resources/natbox) — 免费试用一个月：256MB RAM、0.5 共享核、3GB SSD、100GB 流量 · 需邮箱验证码
 - [VisualCI](https://taofai.com/resources/visualci) — 免费档每月 25,000 积分；公开开源项目每月 1,000,000 积分 · 需绑卡
@@ -484,6 +487,8 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [OpenFingerprint](https://taofai.com/resources/openfingerprint) — 云端 Free 档 $0：每月 500 个活跃访客（按访客 ID 计，不按调用计）；自托管免费、无访客上限 · 需绑卡
 - [Prior Labs TabPFN](https://taofai.com/resources/priorlabs-tabpfn) — Free 档：含 TabPFN-4-Plus（含 Thinking 模式），有免费日限额与月限额（具体数值官方定价页未公布）… · 需绑卡
 - [Epochal](https://taofai.com/resources/epochal) — 学生 $100 API 额度（合格院校即时到账）；研究者最高 $1,000（需申请审核）；另叠加每月 $10 通用额度
+- [Cloudflare Artifacts](https://taofai.com/resources/cloudflare-artifacts) — Workers Free 免费量：每天 1,000 次操作、总存储 100 MB（单仓库 ≤32 MB）… · 需绑卡
+- [Rixl](https://taofai.com/resources/rixl) — Free 档 $0/月（官方定价页口径，面向 hobby projects and prototypes）… · 需绑卡
 
 ## eSIM 与境外号码
 
