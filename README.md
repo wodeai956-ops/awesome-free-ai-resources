@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **638 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **644 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-16
+- 最近同步：2026-12-17
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（25）
-- 免费服务器与 VPS Free Servers & VPS（168）
-- 免费 API 额度 Free API Credits（270）
+- 免费服务器与 VPS Free Servers & VPS（169）
+- 免费 API 额度 Free API Credits（272）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
 > 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -216,6 +216,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Storj](https://taofai.com/resources/storj) — 30 天免费试用，含 2 个 Object Mount 许可（官方定价页口径）；试用容量等细则以开通页为准 · 需绑卡
 - [Bunny CDN](https://taofai.com/resources/bunny) — 14 天免费试用（官网口径），免绑卡；试用后按其按量定价付费，无常驻免费档 · 需绑卡
 - [FPT Cloud](https://taofai.com/resources/fpt-cloud) — 一般用户：官网免费体验入口（时长/额度官网未明示）… · AI 可全程代办
+- [Vertex Nodes](https://taofai.com/resources/vertex-nodes) — 免费档：KVM VPS 4GB 内存 / 2 vCores / 50GB 硬盘＋Docker 容器 6GB 内存 / 200%… · 需绑卡
 
 ## 免费 API 额度
 
@@ -294,7 +295,6 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [OpenAI Codex 学生额度](https://taofai.com/resources/codex-student-credits) — $100 Codex 额度（2,500 credits）
 - [Tavily 学生计划](https://taofai.com/resources/tavily-student) — Project Plan 免费 4 个月，每月 4,000 API credits
 - [AMD Radeon Cloud Token Factory](https://taofai.com/resources/amd-token-factory) — 每日用量按点数（pts）封顶，北京时间 00:00 重置；每把 API Key 有每分钟请求数与并发限制… · 需绑卡
-- [packet.ai Token Factory](https://taofai.com/resources/packet-token-factory) — 免费期内全部模型输入/输出 token $0（官方页未公布日/月用量上限） · 需短信验证码
 - [Dahl Inference](https://taofai.com/resources/dahl-inference) — 新注册送 1 亿 token 免费额度（签约赠送池） · 需绑卡
 - [Nebius AI Builder 计划](https://taofai.com/resources/nebius-builder) — $25 Nebius Token Factory 额度＋$25 Tavily 额度（官方服务条款口径） · AI 可全程代办
 - [BytePlus ModelArk](https://taofai.com/resources/byteplus-modelark) — 每个大模型 50 万 tokens、每个视觉模型 200 万 tokens 免费包（官方产品页口径）… · AI 可全程代办
@@ -489,6 +489,9 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Epochal](https://taofai.com/resources/epochal) — 学生 $100 API 额度（合格院校即时到账）；研究者最高 $1,000（需申请审核）；另叠加每月 $10 通用额度
 - [Cloudflare Artifacts](https://taofai.com/resources/cloudflare-artifacts) — Workers Free 免费量：每天 1,000 次操作、总存储 100 MB（单仓库 ≤32 MB）… · 需绑卡
 - [Rixl](https://taofai.com/resources/rixl) — Free 档 $0/月（官方定价页口径，面向 hobby projects and prototypes）… · 需绑卡
+- [Pullfeed](https://taofai.com/resources/pullfeed) — 免费档：50 个一次性 credits、30 次请求/分钟、全部端点可用 · AI 可全程代办
+- [Mapricot](https://taofai.com/resources/mapricot) — 每 30 天 250,000 次免费请求（地理编码/地点/路线/IP 定位四接口与账号下所有 Key 共用）；地图瓦片免费… · 需绑卡
+- [Fireworks Ultra-fast Buildathon](https://taofai.com/resources/fireworks-buildathon) — 注册者全员：7 天 Nexus Pro 免费；已有 Nexus 账号者改为 $40 credits · AI 可全程代办
 
 ## eSIM 与境外号码
 
