@@ -7,7 +7,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-17
+- 最近同步：2026-12-18
 
 ## 目录
 
@@ -16,7 +16,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - 免费 API 额度 Free API Credits（272）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
-> 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
+> 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
 
 ## 免费 GPU 算力
 
@@ -220,7 +220,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 
 ## 免费 API 额度
 
-- [Fish Audio](https://taofai.com/resources/fish-audio) — Free Tier 每月 8,000 credits（约最多 7 分钟生成） · 需邮箱验证码
+- [Fish Audio](https://taofai.com/resources/fish-audio) — Free Tier 每月 8,000 credits（最多约可生成 7 分钟音频） · 需邮箱验证码
 - [ScaleDown](https://taofai.com/resources/scaledown) — 起步免费 50M tokens（四模型共享）；超出后 $0.05 / 1M tokens · 需邮箱验证码
 - [天翼AI开放平台（TeleAI）](https://taofai.com/resources/teleai) — 活动免费领取 10 亿 Tokens（官网首页活动横幅口径） · 需实名
 - [免费 API 怎么选](https://taofai.com/resources/free-api-compare) — 智谱 GLM-4.7-Flash 输入输出免费；魔搭每天 250 魔粒；硅基流动新用户 2000 万 Tokens…
@@ -544,4 +544,4 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 
 ## 关于
 
-AI指南站（taofai.com）是一个专收录免费资源的中文站点：只收官方有明确免费口径的资源，逐条核实、标注日期，失效即下架。本清单是它的 GitHub 镜像门面。
+领了么（taofai.com）是一个专收录免费资源的中文站点：只收官方有明确免费口径的资源，逐条核实、标注日期，失效即下架。本清单是它的 GitHub 镜像门面。
