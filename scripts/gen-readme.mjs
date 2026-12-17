@@ -44,7 +44,7 @@ L.push('## 目录')
 L.push('')
 for (const [id, zh, en] of CAT) if (byCat[id].length) L.push(`- ${zh} ${en}（${byCat[id].length}）`)
 L.push('')
-L.push('> 本仓库由脚本从 [AI指南站](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。')
+L.push('> 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。')
 L.push('')
 for (const [id, zh, en] of CAT) {
   if (!byCat[id].length) continue
@@ -63,7 +63,7 @@ L.push(`限时优惠时效性强，不进本清单，请看站内好价栏目（
 L.push('')
 L.push('## 关于')
 L.push('')
-L.push('AI指南站（taofai.com）是一个专收录免费资源的中文站点：只收官方有明确免费口径的资源，逐条核实、标注日期，失效即下架。本清单是它的 GitHub 镜像门面。')
+L.push('领了么（taofai.com）是一个专收录免费资源的中文站点：只收官方有明确免费口径的资源，逐条核实、标注日期，失效即下架。本清单是它的 GitHub 镜像门面。')
 L.push('')
 
 writeFileSync(out, L.join('\n'), 'utf8')
