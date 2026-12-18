@@ -1,6 +1,6 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **644 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **647 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
@@ -13,7 +13,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 
 - 免费 GPU 算力 Free GPU（25）
 - 免费服务器与 VPS Free Servers & VPS（169）
-- 免费 API 额度 Free API Credits（272）
+- 免费 API 额度 Free API Credits（274）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -110,7 +110,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Abasthan](https://taofai.com/resources/abasthan) — 首个应用 Free 计划 $0（永久免费档）；新账号另送 $3 欢迎余额试付费计划 · 需邮箱验证码
 - [E2B](https://taofai.com/resources/e2b) — Hobby 计划新用户一次性 $100 用量额度 · 需绑卡
 - [ADE Cloud](https://taofai.com/resources/ade-cloud) — 免费档每月 100 小时云电脑时长（Small 机型计 1 倍），12 GB 磁盘，电脑数量不限共享时长 · AI 可全程代办
-- [Docker Cloud Sandbox](https://taofai.com/resources/docker-sandbox) — 新用户一次性 $250 Cloud Sandbox 计算额度（替代常规 $25 额度） · 需绑卡
+- [Docker Cloud Sandbox](https://taofai.com/resources/docker-sandbox) — sbx+ 新订阅用户一次性 $250 Cloud Sandbox 计算额度（只抵计算，不抵推理与月费） · 需绑卡
 - [GNAME .eu.cc 免费域名](https://taofai.com/resources/gname-eucc) — 普通注册用户 3 个 .eu.cc 免费注册名额（全额抵扣券），注册与续费均为 $0 · AI 可全程代办
 - [Macaly](https://taofai.com/resources/macaly) — 每月 1,000,000 credits（不滚存）；1 个发布项目；网站流量 1 GB/月；文件存储 1 GB… · 需邮箱验证码
 - [中国电信 TeleAgent](https://taofai.com/resources/teleagent) — 专属 Windows 云电脑 1 台（体验期内全功能免费）；新注册赠 3000 积分（3 个月有效）… · 需绑卡
@@ -390,7 +390,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Agenta](https://taofai.com/resources/agenta) — 注册送 500 积分（新组织一次性）；另每月最多 10 天、每天 75 免费积分；2 并发任务、1 项目、2 成员 · 需绑卡
 - [LandingAI](https://taofai.com/resources/landingai) — 注册送 1,000 免费积分（Explore 档一次性）；官方标价 $1＝100 积分，约值 $10 · 需绑卡
 - [PolyAI](https://taofai.com/resources/polyai) — Platform 平台档 $20 免费起始额度，含 10 路并发通话；语音按分钟计费（候选线索记 9.5c+/分钟… · AI 可全程代办
-- [Nous Portal](https://taofai.com/resources/nous-portal) — 免费模型 2 款：Tinsel Alpha（stealth/tinsel-alpha）… · 需绑卡
+- [Nous Portal](https://taofai.com/resources/nous-portal) — 免费模型 1 款：Upstage Solar Mini 4.5 免费版（upstage/solar-mini-4-5:free）… · 需绑卡
 - [AssetFeed](https://taofai.com/resources/assetfeed) — 免费档含 100 credits；模型按量计价示例：重排 1 credit/55,000 tokens（Free 档 1/13,… · AI 可全程代办
 - [Crystal Ball Markets Rates API](https://taofai.com/resources/crystalball-rates-api) — 免费、免注册：quotes/exchange-rates/gold 三份 JSON；官方口径文件每分钟刷新… · AI 可全程代办
 - [PlanVortex](https://taofai.com/resources/planvortex) — Free 0 € 永久免费、免卡：2 个连接账号、不限量发布、日历与指标（官网首页 2026-12-09 直拉实读… · AI 可全程代办
@@ -481,6 +481,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Hookdeck](https://taofai.com/resources/hookdeck) — Free Developer 计划：每月 10,000 events（超量继续接收） · AI 可全程代办
 - [Svix](https://taofai.com/resources/svix) — Free $0：每月最高 50k messages，50 messages/秒，7 天 payload 保留 · 需绑卡
 - [ScreenshotOne](https://taofai.com/resources/screenshotone) — 试用额度：100 free screenshots（全功能试用，一次性） · 需绑卡
+- [Parasail](https://taofai.com/resources/parasail-startup-credits) — 最高 $50,000 credits（官网口径）；实际批多少在申请回复时确认 · AI 可全程代办
 - [Dotslug](https://taofai.com/resources/dotslug) — Free 档 $0/forever：注册送 100 free units、单批最多 5 个名字… · 需绑卡
 - [LogFunnel](https://taofai.com/resources/logfunnel) — Free 档 $0：每月 3,000 次事件、事件明细保留 7 天… · 需邮箱验证码
 - [Mapmira](https://taofai.com/resources/mapmira) — 每月免费：地图 25,000 次加载＋100,000 次原始瓦片、搜索 30,000 units… · 需邮箱验证码
@@ -492,6 +493,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Pullfeed](https://taofai.com/resources/pullfeed) — 免费档：50 个一次性 credits、30 次请求/分钟、全部端点可用 · AI 可全程代办
 - [Mapricot](https://taofai.com/resources/mapricot) — 每 30 天 250,000 次免费请求（地理编码/地点/路线/IP 定位四接口与账号下所有 Key 共用）；地图瓦片免费… · 需绑卡
 - [Fireworks Ultra-fast Buildathon](https://taofai.com/resources/fireworks-buildathon) — 注册者全员：7 天 Nexus Pro 免费；已有 Nexus 账号者改为 $40 credits · AI 可全程代办
+- [LiveKit](https://taofai.com/resources/livekit) — 免费档 Build $0/月：每月含 1,000 分钟 Agent 会话（LiveKit Cloud 托管）… · 需邮箱验证码
 
 ## eSIM 与境外号码
 
