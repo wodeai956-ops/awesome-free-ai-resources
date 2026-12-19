@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **658 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **662 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-19
+- 最近同步：2026-12-20
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（25）
 - 免费服务器与 VPS Free Servers & VPS（171）
-- 免费 API 额度 Free API Credits（277）
+- 免费 API 额度 Free API Credits（281）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -402,6 +402,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [FlatInbox](https://taofai.com/resources/flatinbox) — 免费档 $0、免绑卡：不限成员、地址与域名数，每月发信 500 封、收信 5,000 封，10 GB 存储… · AI 可全程代办
 - [WayMatrix](https://taofai.com/resources/waymatrix) — 免费档 $0、免绑卡：每月 25,000 个矩阵元素，单请求最高 100×100… · AI 可全程代办
 - [Monid 免费 API](https://taofai.com/resources/monid-freeapi) — 免费层：Reddit/TikTok/YouTube 数据接口 $0 调用，每小时 50 次… · AI 可全程代办
+- [七牛云 Conatus](https://taofai.com/resources/qiniu-conatus) — Conatus 限时免费模型：认证用户每日 1 亿 Token 免费额度；充值可提升每日免费额度上限… · AI 可全程代办
 - [VLM Run](https://taofai.com/resources/vlm-run) — 新账号 $10 免费注册余额（Starter $0/月按量计费） · AI 可全程代办
 - [JigsawStack](https://taofai.com/resources/jigsawstack) — 免费版每月 100 万 token，全部小模型开放 · AI 可全程代办
 - [Steel](https://taofai.com/resources/steel) — Launch 档一次性 $30 免费额度（$0/月档） · 需绑卡
@@ -499,6 +500,9 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [阶跃 StepThesis 科研助力计划](https://taofai.com/resources/stepthesis) — 专属模型与资源支持（具体额度官方未公布，以审核结果为准） · AI 可全程代办
 - [Carimagery](https://taofai.com/resources/carimagery) — 免费档：每月 100 张汽车图片（全图库与新渲染可用） · 需邮箱验证码
 - [ogcut](https://taofai.com/resources/ogcut) — 免费档：每月 100 次 API 渲染（全页截图最高 5,000px、签名 URL 可作 og:image；缓存重复不计数） · AI 可全程代办
+- [Statsig](https://taofai.com/resources/statsig) — 免费档（Developer）$0/月：每月 200 万事件（2M events/month）… · 需绑卡
+- [Clockify](https://taofai.com/resources/clockify) — 免费档 $0/月：用户不限（Unlimited users）、计时不限量（Unlimited tracking）；含计时器… · 需邮箱验证码
+- [OneSignal](https://taofai.com/resources/onesignal) — 免费档 $0/月：全渠道基础版（移动推送、Web 推送、邮件、应用内消息）；邮件 10,000 封/月… · 需邮箱验证码
 
 ## eSIM 与境外号码
 
