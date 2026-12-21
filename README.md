@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **662 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **762 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-20
+- 最近同步：2026-12-21
 
 ## 目录
 
-- 免费 GPU 算力 Free GPU（25）
-- 免费服务器与 VPS Free Servers & VPS（171）
-- 免费 API 额度 Free API Credits（281）
+- 免费 GPU 算力 Free GPU（26）
+- 免费服务器与 VPS Free Servers & VPS（181）
+- 免费 API 额度 Free API Credits（284）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -45,6 +45,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Yotta Rudra](https://taofai.com/resources/yotta-rudra) — 免费云额度累计最高 USD 100K：官网 Rudra 页原话「Apply for Rudra to immediately u… · AI 可全程代办
 - [Google Cloud 科研额度](https://taofai.com/resources/google-cloud-research-credits) — 申请制科研云额度：官方 researchers 页设有研究额度申请入口… · AI 可全程代办
 - [AWS 科研云额度](https://taofai.com/resources/aws-research-credit) — 申请制科研云额度：AWS 官方计划页 Cloud Credit for Research 设有 Apply now 申请入口… · AI 可全程代办
+- [AMD Cloud Credits](https://taofai.com/resources/amd-cloud-credits) — AMD Cloud Credits 云端算力额度 · AI 可全程代办
 
 ## 免费服务器与 VPS
 
@@ -219,6 +220,16 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [FPT Cloud](https://taofai.com/resources/fpt-cloud) — 一般用户：官网免费体验入口（时长/额度官网未明示）… · AI 可全程代办
 - [Vertex Nodes](https://taofai.com/resources/vertex-nodes) — 免费档：KVM VPS 4GB 内存 / 2 vCores / 50GB 硬盘＋Docker 容器 6GB 内存 / 200%… · 需绑卡
 - [Heyweb 静态站托管活动](https://taofai.com/resources/heyweb) — 前 1,000 个新账号：每账号 1 个静态站绑自有域名免费上线 12 个月 · 需邮箱验证码
+- [Starling](https://taofai.com/resources/starling-rust-nginx-compatible-web-server) — 完全开源免费自建 · AI 可全程代办
+- [Appland](https://taofai.com/resources/appland) — 免费进入工作台，新建应用支持多应用独立托管、多语言官方网站、隐私与协议、反馈中心、版本与日志、公开 API · AI 可全程代办
+- [BitHut](https://taofai.com/resources/bithut-smart-hosting-free-tier) — 1 个静态网站免费（无时间限制）；其余功能提供 14 天免费体验 · AI 可全程代办
+- [vllm-ascend](https://taofai.com/resources/vllm-ascend) — 开源免费使用 · AI 可全程代办
+- [Fiber](https://taofai.com/resources/gofiber-fiber) — 零内存分配与高性能开发支持 · AI 可全程代办
+- [AWS 亚马逊云科技](https://taofai.com/resources/aws-free-tier) — 海外区域享高达 $200 服务抵扣金；Amazon EC2 提供 2 核 1G、30GB SSD、免费使用公共 IPv4 地址… · 需实名
+- [UpdateTLS](https://taofai.com/resources/updatetls) — 完全免费、无需登录：在线域名实时检测（HTTPS、SMTP、SMTPS、IMAP、IMAPS、POP3S）… · AI 可全程代办
+- [靖界](https://taofai.com/resources/jingjie) — 社区版永久免费，内存要求小于 1GB RAM · AI 可全程代办
+- [Bangzi 梆子](https://taofai.com/resources/bangzi) — 镜像约 15 MiB · AI 可全程代办
+- [Nodicarta](https://taofai.com/resources/nodicarta) — 依赖开源自托管 · AI 可全程代办
 
 ## 免费 API 额度
 
@@ -329,7 +340,6 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Inception Labs（Mercury）](https://taofai.com/resources/inception-labs) — 新账号一次性 100M（1 亿）免费 tokens，全模型共享；免费档限速 1,000 请求/分钟… · 需绑卡
 - [fal.ai](https://taofai.com/resources/fal-ai) — 个人新账号无官方标准赠送额度；Startup Program 审核通过 $1,000 起、最高 $5,000… · 需绑卡
 - [Manus](https://taofai.com/resources/manus) — 每日刷新 credits 300（登录领取，00:00 UTC 重置，不累积、仅当天有效）… · 需绑卡
-- [Free.ai 教育版](https://taofai.com/resources/free-ai-education) — 每月 50 万 Token（仅自托管模型）＋ Pro 请求档 API 密钥 10 万请求/月
 - [Hyperbrowser](https://taofai.com/resources/hyperbrowser) — 免费档含 5,000 credits（1,000 credits = $1 用量） · AI 可全程代办
 - [Antigravity CLI（Gemini CLI 官方替代）](https://taofai.com/resources/antigravity-cli) — 个人 Google 账号免费使用，额度以周为单位设限（官方不公布具体数字） · AI 可全程代办
 - [Crawl4AI Cloud](https://taofai.com/resources/crawl4ai-cloud) — 免费档每月 1,000 credits（1 credit = $0.001） · AI 可全程代办
@@ -503,6 +513,10 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Statsig](https://taofai.com/resources/statsig) — 免费档（Developer）$0/月：每月 200 万事件（2M events/month）… · 需绑卡
 - [Clockify](https://taofai.com/resources/clockify) — 免费档 $0/月：用户不限（Unlimited users）、计时不限量（Unlimited tracking）；含计时器… · 需邮箱验证码
 - [OneSignal](https://taofai.com/resources/onesignal) — 免费档 $0/月：全渠道基础版（移动推送、Web 推送、邮件、应用内消息）；邮件 10,000 封/月… · 需邮箱验证码
+- [ClickUp](https://taofai.com/resources/clickup) — 免费档（Free Forever）$0/月、免绑卡：任务与子任务不限量（Unlimited Tasks & Subtasks）… · 需绑卡
+- [Calendly](https://taofai.com/resources/calendly) — 免费档 $0（Always free）：1 个事件类型（One event type）… · 需邮箱验证码
+- [automasend](https://taofai.com/resources/automasend) — 2 个自定义域名；无限别名；每个规则最多 2 个收件人 · AI 可全程代办
+- [Olostep](https://taofai.com/resources/olostep) — 免费档含 500 credits（官网定价页 FAQ 原文「free plan with 500 credits」）… · 需绑卡
 
 ## eSIM 与境外号码
 
