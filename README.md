@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **762 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **766 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-21
+- 最近同步：2026-12-22
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（26）
 - 免费服务器与 VPS Free Servers & VPS（181）
-- 免费 API 额度 Free API Credits（284）
+- 免费 API 额度 Free API Credits（286）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -505,7 +505,6 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Rixl](https://taofai.com/resources/rixl) — Free 档 $0/月（官方定价页口径，面向 hobby projects and prototypes）… · 需绑卡
 - [Pullfeed](https://taofai.com/resources/pullfeed) — 免费档：50 个一次性 credits、30 次请求/分钟、全部端点可用 · AI 可全程代办
 - [Mapricot](https://taofai.com/resources/mapricot) — 每 30 天 250,000 次免费请求（地理编码/地点/路线/IP 定位四接口与账号下所有 Key 共用）；地图瓦片免费… · 需绑卡
-- [Fireworks Ultra-fast Buildathon](https://taofai.com/resources/fireworks-buildathon) — 注册者全员：7 天 Nexus Pro 免费；已有 Nexus 账号者改为 $40 credits · AI 可全程代办
 - [LiveKit](https://taofai.com/resources/livekit) — 免费档 Build $0/月：每月含 1,000 分钟 Agent 会话（LiveKit Cloud 托管）… · 需邮箱验证码
 - [阶跃 StepThesis 科研助力计划](https://taofai.com/resources/stepthesis) — 专属模型与资源支持（具体额度官方未公布，以审核结果为准） · AI 可全程代办
 - [Carimagery](https://taofai.com/resources/carimagery) — 免费档：每月 100 张汽车图片（全图库与新渲染可用） · 需邮箱验证码
@@ -517,6 +516,9 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Calendly](https://taofai.com/resources/calendly) — 免费档 $0（Always free）：1 个事件类型（One event type）… · 需邮箱验证码
 - [automasend](https://taofai.com/resources/automasend) — 2 个自定义域名；无限别名；每个规则最多 2 个收件人 · AI 可全程代办
 - [Olostep](https://taofai.com/resources/olostep) — 免费档含 500 credits（官网定价页 FAQ 原文「free plan with 500 credits」）… · 需绑卡
+- [UrlChart](https://taofai.com/resources/urlchart) — 免费档：每月 1,000 次独立渲染（unique renders），单边最大 1000px（1 MP），无需 API Key… · AI 可全程代办
+- [NetAPI](https://taofai.com/resources/netapi) — FREE 套餐 $0/月（官网定价页在列）；免费数据集无需任何套餐… · AI 可全程代办
+- [Agentrail](https://taofai.com/resources/agentrail) — Free 档永久免费：每月 1M events、5,000 条 agent journeys… · 需绑卡
 
 ## eSIM 与境外号码
 
