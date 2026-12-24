@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **774 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **778 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-23
+- 最近同步：2026-12-24
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（26）
-- 免费服务器与 VPS Free Servers & VPS（183）
-- 免费 API 额度 Free API Credits（289）
+- 免费服务器与 VPS Free Servers & VPS（185）
+- 免费 API 额度 Free API Credits（290）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -220,6 +220,8 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [FPT Cloud](https://taofai.com/resources/fpt-cloud) — 一般用户：官网免费体验入口（时长/额度官网未明示）… · AI 可全程代办
 - [Vertex Nodes](https://taofai.com/resources/vertex-nodes) — 免费档：KVM VPS 4GB 内存 / 2 vCores / 50GB 硬盘＋Docker 容器 6GB 内存 / 200%… · 需绑卡
 - [Heyweb 静态站托管活动](https://taofai.com/resources/heyweb) — 前 1,000 个新账号：每账号 1 个静态站绑自有域名免费上线 12 个月 · 需邮箱验证码
+- [InfinityFree](https://taofai.com/resources/infinityfree) — 5GB 磁盘空间，PHP + MySQL 数据库，免费 SSL 证书 · AI 可全程代办
+- [1Byte](https://taofai.com/resources/1byte-free-trial) — 新客 30 天免费试用（Cloud Server 云服务器 / Hosting 托管） · 需绑卡
 - [Starling](https://taofai.com/resources/starling-rust-nginx-compatible-web-server) — 完全开源免费自建 · AI 可全程代办
 - [Appland](https://taofai.com/resources/appland) — 免费进入工作台，新建应用支持多应用独立托管、多语言官方网站、隐私与协议、反馈中心、版本与日志、公开 API · AI 可全程代办
 - [BitHut](https://taofai.com/resources/bithut-smart-hosting-free-tier) — 1 个静态网站免费（无时间限制）；其余功能提供 14 天免费体验 · AI 可全程代办
@@ -524,6 +526,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Corti for Startups](https://taofai.com/resources/corti-startups) — 最高 $5,000 免费额度（可跨 Corti 模型与语音、编码、Agent API 任意组合使用） · AI 可全程代办
 - [Experiential Labs](https://taofai.com/resources/experiential-labs) — Free 档 $0：每天 1M token（三核心模型共享）；每核心模型 10 RPM、250K TPM… · 需绑卡
 - [DeepInfra DeepStart](https://taofai.com/resources/deepinfra-deepstart) — 约 50,000,000,000（500 亿）免费 token（官方口径：at DeepSeek V4 Flash prices… · AI 可全程代办
+- [TestMu Embody](https://taofai.com/resources/testmu-embody) — Free 档 $0：500 credits 一次性给完（once，不按月刷新）、1 台并行、单次会话最长 30 分钟 · AI 可全程代办
 
 ## eSIM 与境外号码
 
