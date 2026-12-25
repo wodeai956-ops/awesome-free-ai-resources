@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **778 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **791 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-24
+- 最近同步：2026-12-25
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（26）
-- 免费服务器与 VPS Free Servers & VPS（185）
-- 免费 API 额度 Free API Credits（290）
+- 免费服务器与 VPS Free Servers & VPS（186）
+- 免费 API 额度 Free API Credits（293）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -126,13 +126,13 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Waifly](https://taofai.com/resources/waifly) — 免费档 €0 永久：300 MB 内存 / 1 GB 存储 / CPU 上限 30%，1 台服务器＋1 个 MySQL 数据库 · 需邮箱验证码
 - [NeoHeberg](https://taofai.com/resources/neoheberg) — 0-Coin 免费 VPS：512 MB 内存、Debian 系统、仅 IPv6 · 需邮箱验证码
 - [Nodaroo](https://taofai.com/resources/nodaroo) — 免费档共享 200% CPU / 6 GB 内存 / 50 GB 存储；账户 1 个免费服务器槽位 · 需邮箱验证码
-- [orkestr](https://taofai.com/resources/orkestr) — Starter 档 €0：1 个项目与环境，Postgres 或 Redis 附加组件（二选一），自定义域名＋自动 SSL · AI 可全程代办
+- [orkestr](https://taofai.com/resources/orkestr) — Starter 档 €0：1 个项目与环境，Postgres 或 Redis 附加组件（二选一），自定义域名＋自动 SSL
 - [Naijacloud](https://taofai.com/resources/naijacloud) — 免费档：1 个 Web 应用＋1 个数据库（每工作区），无限静态站，每月 1,000 封邮件，5 GB 存储… · 需绑卡
 - [Vexlo](https://taofai.com/resources/vexlo) — Starter 免费档 ₹0 / $0：512 MB 内存 / 0.5 vCPU，1 个应用，共享容器存储… · AI 可全程代办
 - [cWeb](https://taofai.com/resources/cweb) — Free 档 £0：10 个前端网站、1 个后端应用、每个受支持应用 2 GB 持久存储、每月 100 次部署… · 需邮箱验证码
 - [HiDNS](https://taofai.com/resources/hidns) — 每人限申请 1 个免费域名（多域名需求可发工单申请额外配额）
 - [Hoody](https://taofai.com/resources/hoody) — 免费档最多 3 台电脑，共享 2 核 CPU / 3 GB 内存 / 20 GB 存储、10 Mbps 网络 · 需邮箱验证码
-- [GoogieHost](https://taofai.com/resources/googiehost) — 免费档 1 GB NVMe 存储、1 个网站、不限量带宽（官网口径）、1 个 MySQL 数据库 · AI 可全程代办
+- [GoogieHost](https://taofai.com/resources/googiehost) — 免费档 1 GB NVMe 存储、1 个网站、不限量带宽（官网口径）、1 个 MySQL 数据库
 - [IPv64.net](https://taofai.com/resources/ipv64) — 免费账户可注册 DynDNS 域名（数量与每日更新、API 调用有免费档限额，见官网 Account & limits） · 需邮箱验证码
 - [LXI](https://taofai.com/resources/lxi) — Free 档 5 GB 网页空间、无限流量、免费 lxi.be 子域名；新账号 5000 起步 AI 点数… · AI 可全程代办
 - [BlueServers 免费服务器计划](https://taofai.com/resources/blueservers) — 获批项目给免费 VPS（多数从 1 vCPU / 1 GB 内存起，负载超出 VPS 能力时才给独立服务器） · AI 可全程代办
@@ -162,18 +162,18 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Nhost](https://taofai.com/resources/nhost) — 免费 Starter $0/月：限 1 个项目；1 GB 数据库（Postgres）；1 GB 文件存储；5 GB 出口流量… · 需邮箱验证码
 - [FreeDNS (afraid.org)](https://taofai.com/resources/freedns-afraid) — 免费子域名托管＋动态/静态 DNS＋Web 转发… · 需邮箱验证码
 - [Noxc](https://taofai.com/resources/noxc) — 在公共域名（首推 noxc.uk，另有 meoy.top、v-1.top 列于官网页脚）下免费注册子域名… · AI 可全程代办
-- [DNSHE](https://taofai.com/resources/dnshe) — 免费域名注册（官网开放后缀 de5.net / us.ci / cc.cd / bot.cd 等，更多后缀登录控制台查看）… · AI 可全程代办
+- [DNSHE](https://taofai.com/resources/dnshe) — 免费域名注册（官网开放后缀 de5.net / us.ci / cc.cd / bot.cd 等，更多后缀登录控制台查看）…
 - [MongoDB 学生包](https://taofai.com/resources/mongodb-student-pack) — $50 Atlas 积分＋免费 MongoDB 认证一次（官网称认证价值 $150，合计 $200 of Benefits）
 - [CreateOS Sandbox](https://taofai.com/resources/createos-sandbox) — 新账号 500 免费 credits（官网产品页口径 New accounts start with 500 free cred… · 需绑卡
 - [Caliber Node](https://taofai.com/resources/caliber-node) — BYOH 免费授权：1 台服务器、最多装 4 个应用，$0… · AI 可全程代办
 - [wwxx.uk 免费二级域名](https://taofai.com/resources/wwxx-free-domain) — 免费注册 .wwxx.uk / .kk5.uk 二级域名（官网未明示每账号数量上限，以控制台为准） · 需邮箱验证码
-- [GratisVPS](https://taofai.com/resources/gratisvps) — 免费套餐 1 台 KVM VPS：2 vCPU、2 GB 内存、40 GB NVMe、每月 5 TB 流量… · 需邮箱验证码
-- [Northwest 免费域名](https://taofai.com/resources/northwest-free-domain) — 每个账号第一个域名免费（价值上限 $25）；留在平台期间每年续费免费 · AI 可全程代办
+- [GratisVPS](https://taofai.com/resources/gratisvps) — 免费套餐 1 台 KVM VPS：2 vCPU、2 GB 内存、40 GB NVMe、每月 5 TB 流量… · 需绑卡
+- [Northwest 免费域名](https://taofai.com/resources/northwest-free-domain) — 每个账号第一个域名免费（价值上限 $25）；留在平台期间每年续费免费
 - [Azure 学生版](https://taofai.com/resources/azure-students) — $100 额度（12 个月内用）＋20 多种热门服务 12 个月每月免费量（B1s、B2pts v2… · 需绑卡
 - [localhost.cc 免费二级域名](https://taofai.com/resources/localhost-cc-free-domain) — 新用户默认 10 积分，可申请 1 个普通二级域名（溢价名按平台标价消耗更多积分） · AI 可全程代办
 - [Simafri](https://taofai.com/resources/simafri) — 0.5 vCPU / 512 MB 内存（另 1 GB swap）/ 5 GB NVMe SSD，root SSH… · AI 可全程代办
 - [ASCS Cloud](https://taofai.com/resources/ascs-cloud) — 免费档 micro 容器：1 vCPU（Xeon E5 2650 v0）/ 512 MB 内存 / 16 GB SSD… · AI 可全程代办
-- [腾讯云 OpenClaw 迁移活动](https://taofai.com/resources/tencent-openclaw) — 免费领取 1 个月 OpenClaw 云服务器（AI 型套餐，内含模型使用额度）；数据迁移成功后可再领取 3 个月免费续期 · AI 可全程代办
+- [腾讯云 OpenClaw 迁移活动](https://taofai.com/resources/tencent-openclaw) — 免费领取 1 个月 OpenClaw 云服务器（AI 型套餐，内含模型使用额度）；数据迁移成功后可再领取 3 个月免费续期 · 需绑卡
 - [Natbox](https://taofai.com/resources/natbox) — 免费试用一个月：256MB RAM、0.5 共享核、3GB SSD、100GB 流量 · 需邮箱验证码
 - [VisualCI](https://taofai.com/resources/visualci) — 免费档每月 25,000 积分；公开开源项目每月 1,000,000 积分 · 需绑卡
 - [Solare](https://taofai.com/resources/solare) — 免费档：KVM VPS 等服务器免费开通（官方控制台口径）；规格在创建时按所选节点的剩余内存/硬盘自选 · 需绑卡
@@ -201,12 +201,12 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [EU.org](https://taofai.com/resources/euorg) — 免费子域名注册（官网口径，1996 年至今），面向个人与非营利组织 · AI 可全程代办
 - [阿里云 ECS 免费试用](https://taofai.com/resources/aliyun-ecs-trial) — 个人用户 300 元免费额度、企业用户 660 元免费额度，另含每月 220GB 公网流量额度 · 需绑卡
 - [Vertal](https://taofai.com/resources/vertal) — Free 档 $0：3 个项目、每月 US$0.50 用量（硬上限） · AI 可全程代办
-- [Microsoft for Startups](https://taofai.com/resources/microsoft-startups) — 企业验证后可解锁最高 $5,000 Startup credits；随持续用量逐步解锁… · AI 可全程代办
-- [Google for Startups Cloud Program](https://taofai.com/resources/google-startups) — AI 初创：第一年 100% 覆盖最高 $250,000，第二年 20% 覆盖最高再 $100,000… · AI 可全程代办
-- [AWS Activate](https://taofai.com/resources/aws-activate) — 最高 $200,000 Activate Credits（官网口径）；实际批多少按申请审核结果定，分档细则官网未明示 · AI 可全程代办
-- [Cloudflare for Startups](https://taofai.com/resources/cloudflare-startups) — Tier 3 $10,000（自筹/自筹资金、融资 <$1M、无最低融资要求）；Tier 2 $100,000（融资 <$5M… · AI 可全程代办
-- [OVHcloud Startup Program](https://taofai.com/resources/ovhcloud-startup) — Start 档：€10,000 免费云额度（12 个月）＋6 小时工程师一对一… · AI 可全程代办
-- [Scaleway 初创计划](https://taofai.com/resources/scaleway-startups) — Founders Program：最高 €1,000 云额度，一年内使用… · AI 可全程代办
+- [Microsoft for Startups](https://taofai.com/resources/microsoft-startups) — 企业验证后可解锁最高 $5,000 Startup credits；随持续用量逐步解锁…
+- [Google for Startups Cloud Program](https://taofai.com/resources/google-startups) — AI 初创：第一年 100% 覆盖最高 $250,000，第二年 20% 覆盖最高再 $100,000…
+- [AWS Activate](https://taofai.com/resources/aws-activate) — 最高 $200,000 Activate Credits（官网口径）；实际批多少按申请审核结果定，分档细则官网未明示
+- [Cloudflare for Startups](https://taofai.com/resources/cloudflare-startups) — Tier 3 $10,000（自筹/自筹资金、融资 <$1M、无最低融资要求）；Tier 2 $100,000（融资 <$5M…
+- [OVHcloud Startup Program](https://taofai.com/resources/ovhcloud-startup) — Start 档：€10,000 免费云额度（12 个月）＋6 小时工程师一对一…
+- [Scaleway 初创计划](https://taofai.com/resources/scaleway-startups) — Founders Program：最高 €1,000 云额度，一年内使用…
 - [NVIDIA Inception](https://taofai.com/resources/nvidia-inception) — 会员可获 NVIDIA 与伙伴的免费云额度（free cloud credits），具体金额与发放方式官方未公开… · AI 可全程代办
 - [さくらのVPS（樱花 VPS）](https://taofai.com/resources/sakura-vps) — 申请时选择信用卡支付，全プラン 2 周免费试用（官网原文口径） · 需绑卡
 - [NHN Cloud](https://taofai.com/resources/nhn-cloud) — 注册支付手段（결제 수단 등록）后即时发放免费额度（官网韩文原文：결제 수단 등록하면 바로 지급되는 혜택）… · 需绑卡
@@ -217,7 +217,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Wasabi](https://taofai.com/resources/wasabi) — 企业邮箱域名：100GB 存储试用 30 天；免费邮箱域名（如 Gmail）：10GB 试用 14 天（官方定价页原文口径） · 需邮箱验证码
 - [Storj](https://taofai.com/resources/storj) — 30 天免费试用，含 2 个 Object Mount 许可（官方定价页口径）；试用容量等细则以开通页为准 · 需绑卡
 - [Bunny CDN](https://taofai.com/resources/bunny) — 14 天免费试用（官网口径），免绑卡；试用后按其按量定价付费，无常驻免费档 · 需绑卡
-- [FPT Cloud](https://taofai.com/resources/fpt-cloud) — 一般用户：官网免费体验入口（时长/额度官网未明示）… · AI 可全程代办
+- [FPT Cloud](https://taofai.com/resources/fpt-cloud) — 一般用户：官网免费体验入口（时长/额度官网未明示）…
 - [Vertex Nodes](https://taofai.com/resources/vertex-nodes) — 免费档：KVM VPS 4GB 内存 / 2 vCores / 50GB 硬盘＋Docker 容器 6GB 内存 / 200%… · 需绑卡
 - [Heyweb 静态站托管活动](https://taofai.com/resources/heyweb) — 前 1,000 个新账号：每账号 1 个静态站绑自有域名免费上线 12 个月 · 需邮箱验证码
 - [InfinityFree](https://taofai.com/resources/infinityfree) — 5GB 磁盘空间，PHP + MySQL 数据库，免费 SSL 证书 · AI 可全程代办
@@ -234,6 +234,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Nodicarta](https://taofai.com/resources/nodicarta) — 依赖开源自托管 · AI 可全程代办
 - [YugabyteDB Aeon Serverless](https://taofai.com/resources/yugabyte-aeon-serverless) — Serverless Postgres 免费额度：2 vCPU、16 GiB RAM、100 GiB 存储（账号级共享… · 需绑卡
 - [Simular Box](https://taofai.com/resources/simular-box) — 免费一次性 5,000 积分（分 3,000＋2,000 两笔发放，各笔有效期 30 天… · AI 可全程代办
+- [Grok for Startups](https://taofai.com/resources/grok-startups) — 申请制 credit grant（额度授予）：同一份额度余额通用于 Grok、Grok Bot… · AI 可全程代办
 
 ## 免费 API 额度
 
@@ -261,7 +262,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Pollinations](https://taofai.com/resources/pollinations) — 初始余额 $0；免费额度靠任务（Quests）发放，全部任务总计约 3 Pollen（创建第一个 API 密钥奖励 $0.25）
 - [SambaNova Cloud](https://taofai.com/resources/sambanova) — 免费层：每模型每天 20 次 / 20 万 token；另有注册 $5 额度（30 天） · 需绑卡
 - [超算互联网](https://taofai.com/resources/scnet) — 新客免费 1000 万 Token 量包（GLM-5.3-Flash，1024K 上下文），注册即享、实时到账 · 需实名
-- [Devin](https://taofai.com/resources/devin) — Free 计划 $0，含轻量 agent 编程额度（Light quota），可用模型受限
+- [Devin](https://taofai.com/resources/devin) — Free 计划 $0，含轻量 agent 编程额度（Light quota），可用模型受限…
 - [Cerebras](https://taofai.com/resources/cerebras) — 一次性 $5 试用金（绑卡后发放）；试用限速 gpt-oss-120b 5 RPM、每日 100 万 tokens · 需绑卡
 - [K-EXAONE 2.5（EXAONE API）](https://taofai.com/resources/k-exaone) — K-EXAONE 2.5 API 免费开放（限速官方未公布）；512K tokens 上下文，OpenAI 兼容接口 · 需绑卡
 - [Amazon Bedrock AgentCore 网络搜索](https://taofai.com/resources/bedrock-agentcore-search) — 每月前 5,000 次网络搜索免费（组织内全部账号共享）；超出按 $7/1,000 次计费 · 需绑卡
@@ -301,7 +302,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Weaviate Cloud](https://taofai.com/resources/weaviate) — Free 档：10 万 objects、1 GB 内存、10 GB 磁盘 · AI 可全程代办
 - [Qdrant Cloud](https://taofai.com/resources/qdrant) — Free 集群：0.5 vCPU / 1 GB RAM / 4 GB 磁盘 · AI 可全程代办
 - [Clerk](https://taofai.com/resources/clerk) — Hobby 档：每应用 50,000 月留存用户（MRU）… · AI 可全程代办
-- [Resend](https://taofai.com/resources/resend) — Free 档：每月 3,000 封邮件（每日上限 100 封）、3 个域名 · AI 可全程代办
+- [Resend](https://taofai.com/resources/resend) — Free 档：每月 3,000 封邮件（每日上限 100 封）、3 个域名
 - [LangSmith](https://taofai.com/resources/langsmith) — Developer 档：1 seat、每月 5,000 条 base traces（保留 14 天） · 需绑卡
 - [Weights & Biases](https://taofai.com/resources/wandb) — Free 档：实验跟踪个人免费；Weave 每月 1 GB trace 摄入 + 5 GB 存储 · AI 可全程代办
 - [GitHub 学生开发者包](https://taofai.com/resources/github-student-pack) — 100 多家合作方学生福利包
@@ -337,7 +338,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Regolo.ai](https://taofai.com/resources/regolo) — 新用户免费试用 30 天：全核心模型每天 100 万 Tokens · AI 可全程代办
 - [Modulate](https://taofai.com/resources/modulate) — 新户 1000 credits（转写约 400 小时） · AI 可全程代办
 - [Wiro 学生计划](https://taofai.com/resources/wiro-student) — 学生 $200 一次性额度 · 需邮箱验证码
-- [腾讯云开发小程序成长计划](https://taofai.com/resources/tencent-miniprogram-growth) — 10 亿 Token 文本额度＋10 万张生图额度（AI 资源包） · AI 可全程代办
+- [腾讯云开发小程序成长计划](https://taofai.com/resources/tencent-miniprogram-growth) — 10 亿 Token 文本额度＋10 万张生图额度（AI 资源包） · 需绑卡
 - [Rime](https://taofai.com/resources/rime) — Free 档每月 $50 用量额度（覆盖 Prism、Mist v3、Coda v2、Rime STT） · 需邮箱验证码
 - [OpenAI API](https://taofai.com/resources/openai-api) — 无公开免费档、无新户试用金；数据共享每日免费 token：Build 组织第一组模型每日 25 万、第二组每日 250 万… · 需绑卡
 - [Cursor](https://taofai.com/resources/cursor) — 免费档 Limited agent requests＋Limited Chat requests（官方未公布具体次数）… · 需绑卡
@@ -400,7 +401,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Landbase](https://taofai.com/resources/landbase) — 新账号 1,000 免费积分（官网定价页明示 No credit card required）；官网称数据集 800M+ 人… · 需绑卡
 - [ctlogs.dev](https://taofai.com/resources/ctlogs) — 免费 Key 每月 10,000 积分（/v1/org 计 10 积分/次，其余方法 1 积分/次），100 次/小时… · AI 可全程代办
 - [Nango](https://taofai.com/resources/nango) — 免费档 $0/月：10 个连接、10 小时/月计算、10GB/月流量；含 API 与 MCP 授权… · 需邮箱验证码
-- [Ristria](https://taofai.com/resources/ristria) — Free 档每月 1,500 积分（每月续发）；搜索 1 积分/次，深度研究与抓取按端点计 3–5 积分 · AI 可全程代办
+- [Ristria](https://taofai.com/resources/ristria) — Free 档每月 1,500 积分（每月续发）；搜索 1 积分/次，深度研究与抓取按端点计 3–5 积分 · 需绑卡
 - [Perceptlayer](https://taofai.com/resources/perceptlayer) — 注册一次性赠送 100 免费积分；成功调用 1 积分/次，失败调用不计费 · 需邮箱验证码
 - [Requesty](https://taofai.com/resources/requesty) — Free 档每天 200 次请求（仅限免费模型）；候选线索另称上限 20 次/分钟，官方定价页未直接标明 · 需绑卡
 - [Agenta](https://taofai.com/resources/agenta) — 注册送 500 积分（新组织一次性）；另每月最多 10 天、每天 75 免费积分；2 并发任务、1 项目、2 成员 · 需绑卡
@@ -415,8 +416,8 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Checkmeup](https://taofai.com/resources/checkmeup) — Hobby 免费：10 个监控项、5 分钟检查间隔、六类监控全开（官网 2026-12-09 直拉实读）… · AI 可全程代办
 - [FlatInbox](https://taofai.com/resources/flatinbox) — 免费档 $0、免绑卡：不限成员、地址与域名数，每月发信 500 封、收信 5,000 封，10 GB 存储… · AI 可全程代办
 - [WayMatrix](https://taofai.com/resources/waymatrix) — 免费档 $0、免绑卡：每月 25,000 个矩阵元素，单请求最高 100×100… · AI 可全程代办
-- [Monid 免费 API](https://taofai.com/resources/monid-freeapi) — 免费层：Reddit/TikTok/YouTube 数据接口 $0 调用，每小时 50 次… · AI 可全程代办
-- [七牛云 Conatus](https://taofai.com/resources/qiniu-conatus) — Conatus 限时免费模型：认证用户每日 1 亿 Token 免费额度；充值可提升每日免费额度上限… · AI 可全程代办
+- [Monid 免费 API](https://taofai.com/resources/monid-freeapi) — 免费层：Reddit/TikTok/YouTube 数据接口 $0 调用，每小时 50 次… · 需绑卡
+- [七牛云 Conatus](https://taofai.com/resources/qiniu-conatus) — Conatus 限时免费模型：认证用户每日 1 亿 Token 免费额度；充值可提升每日免费额度上限… · 需绑卡
 - [VLM Run](https://taofai.com/resources/vlm-run) — 新账号 $10 免费注册余额（Starter $0/月按量计费） · AI 可全程代办
 - [JigsawStack](https://taofai.com/resources/jigsawstack) — 免费版每月 100 万 token，全部小模型开放 · AI 可全程代办
 - [Steel](https://taofai.com/resources/steel) — Launch 档一次性 $30 免费额度（$0/月档） · 需绑卡
@@ -438,7 +439,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [OpenWeatherMap](https://taofai.com/resources/openweathermap) — One Call：每天 1,000 次 API 调用免费，超出 $0.0015/次 · AI 可全程代办
 - [Open-Meteo](https://taofai.com/resources/open-meteo) — 免费 API：每天 10,000 次调用、600 次/分钟，免 key · AI 可全程代办
 - [Visual Crossing](https://taofai.com/resources/visual-crossing) — 注册账户：每天 1,000 free records · AI 可全程代办
-- [Google Cloud Translation API](https://taofai.com/resources/google-translate) — 每月前 500,000 字符免费（以 $10/月抵扣金形式发放） · AI 可全程代办
+- [Google Cloud Translation API](https://taofai.com/resources/google-translate) — 每月前 500,000 字符免费（以 $10/月抵扣金形式发放） · 需绑卡
 - [Azure Translator](https://taofai.com/resources/azure-translator) — F0 免费档：每月 2,000,000 字符标准翻译免费 · 需绑卡
 - [Alpha Vantage](https://taofai.com/resources/alpha-vantage) — 免费档：每天 25 次 API 请求（标准上限），多数端点免费开放 · AI 可全程代办
 - [Financial Modeling Prep](https://taofai.com/resources/financial-modeling-prep) — Basic $0：每天 250 calls、150+ 端点；30 天带宽上限 500MB · AI 可全程代办
@@ -461,14 +462,14 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Mem0](https://taofai.com/resources/mem0) — Free 档：自带 LLM key 时每月 50,000 adds＋10,000 retrievals（首 30 天平台供模型口… · AI 可全程代办
 - [Zep](https://taofai.com/resources/zep) — 免费起步：每月 10,000 credits（Prototyping 口径）… · AI 可全程代办
 - [Zilliz Cloud](https://taofai.com/resources/zilliz) — Free Tier：5GB 存储、每月 2.5M vCUs、最多 5 个 collections · AI 可全程代办
-- [Zoho Mail](https://taofai.com/resources/zoho-mail) — Forever Free 计划：1 个域名、最多 5 个用户、每用户 5GB 邮箱存储（官方定价页口径） · AI 可全程代办
+- [Zoho Mail](https://taofai.com/resources/zoho-mail) — Forever Free 计划：1 个域名、最多 5 个用户、每用户 5GB 邮箱存储（官方定价页口径）
 - [ImprovMX](https://taofai.com/resources/improvmx) — 免费层：自定义域名邮箱转发（官网口径），免绑卡 · AI 可全程代办
 - [腾讯云 TokenHub](https://taofai.com/resources/tencent-tokenhub) — 每个主账号一次免费体验额度：所有语言模型均提供 100 万 Tokens 免费体验额度… · 需绑卡
 - [Revecto](https://taofai.com/resources/revecto) — Free 档 €0：每月 500 份 PDF、1 个 API Key、2 个模板、1 个项目 · AI 可全程代办
 - [evalship](https://taofai.com/resources/evalship) — Free 档 $0：每月 250,000 events（整个组织共享）、2 名用户、评测历史保留 30 天 · 需绑卡
 - [Cartesia](https://taofai.com/resources/cartesia) — Free $0：每月 20,000 credits（TTS Sonic 与 STT Ink 共用） · 需绑卡
 - [Vercel AI Gateway](https://taofai.com/resources/vercel-ai-gateway) — 免费档每月含 $5 credits（仅限 Free Tier 合格模型子集） · 需绑卡
-- [Google Cloud Vision API](https://taofai.com/resources/google-vision) — 每个收费特征每月前 1,000 units 免费（Label / Text / Face 等各自计算） · 需实名
+- [Google Cloud Vision API](https://taofai.com/resources/google-vision) — 每个收费特征每月前 1,000 units 免费（Label / Text / Face 等各自计算） · 需绑卡
 - [OCR.space API](https://taofai.com/resources/ocr-space) — 免费 API key：每天 25,000 次请求（Engine 1/2）；无 key 时每 IP 每天 500 次 · 需邮箱验证码
 - [AWS Textract](https://taofai.com/resources/aws-textract) — 免费试用（新 AWS 客户 3 个月）：Detect Document Text 每月 1,000 页… · 需绑卡
 - [Brave Search API](https://taofai.com/resources/brave-search) — 每月赠 $5 免费调用额度（官网称每月最高 $20 免费调用）；Search 计划 $5/1,000 次 · 需绑卡
@@ -498,7 +499,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Hookdeck](https://taofai.com/resources/hookdeck) — Free Developer 计划：每月 10,000 events（超量继续接收） · AI 可全程代办
 - [Svix](https://taofai.com/resources/svix) — Free $0：每月最高 50k messages，50 messages/秒，7 天 payload 保留 · 需绑卡
 - [ScreenshotOne](https://taofai.com/resources/screenshotone) — 试用额度：100 free screenshots（全功能试用，一次性） · 需绑卡
-- [Parasail](https://taofai.com/resources/parasail-startup-credits) — 最高 $50,000 credits（官网口径）；实际批多少在申请回复时确认 · AI 可全程代办
+- [Parasail](https://taofai.com/resources/parasail-startup-credits) — 最高 $50,000 credits（官网口径）；实际批多少在申请回复时确认
 - [Dotslug](https://taofai.com/resources/dotslug) — Free 档 $0/forever：注册送 100 free units、单批最多 5 个名字… · 需绑卡
 - [LogFunnel](https://taofai.com/resources/logfunnel) — Free 档 $0：每月 3,000 次事件、事件明细保留 7 天… · 需邮箱验证码
 - [Mapmira](https://taofai.com/resources/mapmira) — 每月免费：地图 25,000 次加载＋100,000 次原始瓦片、搜索 30,000 units… · 需邮箱验证码
@@ -527,6 +528,9 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Experiential Labs](https://taofai.com/resources/experiential-labs) — Free 档 $0：每天 1M token（三核心模型共享）；每核心模型 10 RPM、250K TPM… · 需绑卡
 - [DeepInfra DeepStart](https://taofai.com/resources/deepinfra-deepstart) — 约 50,000,000,000（500 亿）免费 token（官方口径：at DeepSeek V4 Flash prices… · AI 可全程代办
 - [TestMu Embody](https://taofai.com/resources/testmu-embody) — Free 档 $0：500 credits 一次性给完（once，不按月刷新）、1 台并行、单次会话最长 30 分钟 · AI 可全程代办
+- [Gainflow](https://taofai.com/resources/gainflow) — Free 档 $0：每月 1,000 credits（约合 1,000 个普通页面、500 次搜索或 200 次品牌查询）… · AI 可全程代办
+- [Abstract API](https://taofai.com/resources/abstract-api) — 每个 API 均有永久免费层：邮箱验证与电话验证注册送 100 次请求，IP 地理位置注册送 1,000 次请求… · 需邮箱验证码
+- [Google Cloud Conversational Agents](https://taofai.com/resources/google-conversational-agents) — 新用户免费试用额度：Conversational Agents (Flows) $600… · AI 可全程代办
 
 ## eSIM 与境外号码
 
