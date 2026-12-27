@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **798 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **807 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-26
+- 最近同步：2026-12-27
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（27）
 - 免费服务器与 VPS Free Servers & VPS（190）
-- 免费 API 额度 Free API Credits（304）
+- 免费 API 额度 Free API Credits（308）
 - eSIM 与境外号码 eSIM & Global Numbers（42）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -244,9 +244,12 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 ## 免费 API 额度
 
 - [Fish Audio](https://taofai.com/resources/fish-audio) — Free Tier 每月 8,000 credits（最多约可生成 7 分钟音频） · 需邮箱验证码
+- [Sarvam](https://taofai.com/resources/sarvam) — 注册送 ₹100 worth of free credits（官网定价页 FAQ 口径），全部 API 共用同一余额
 - [ScaleDown](https://taofai.com/resources/scaledown) — 起步免费 50M tokens（四模型共享）；超出后 $0.05 / 1M tokens · 需邮箱验证码
 - [SoterAI](https://taofai.com/resources/soterai) — Free 档 ₹0 forever：API Guard 体验、Playground 访问、1 个项目、基础日志（官网定价页口径）
+- [Spro](https://taofai.com/resources/spro) — Free 档 $0/月：每月 10 次请求（定价卡口径）、2 RPM、1 个工作区、1 个 API key、日志保留 7 天
 - [天翼AI开放平台（TeleAI）](https://taofai.com/resources/teleai) — 活动免费领取 10 亿 Tokens（官网首页活动横幅口径） · 需实名
+- [TranscriptSocial](https://taofai.com/resources/transcriptsocial) — 新账号 100 free credits（官网口径 Start with 100 free credits）；失败…
 - [Trigger.dev](https://taofai.com/resources/trigger-dev) — Free 档 $0/月：每月 $5 免费使用额度、20 个并发运行（官网定价页结构化数据口径）
 - [Unstructured](https://taofai.com/resources/unstructured) — Personal 档：一次性 $150 免费额度（Includes $150 in credit, one time. No c… · 需绑卡
 - [免费 API 怎么选](https://taofai.com/resources/free-api-compare) — 智谱 GLM-4.7-Flash 输入输出免费；魔搭每天 250 魔粒；硅基流动新用户 2000 万 Tokens…
@@ -547,6 +550,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Gainflow](https://taofai.com/resources/gainflow) — Free 档 $0：每月 1,000 credits（约合 1,000 个普通页面、500 次搜索或 200 次品牌查询）…
 - [Abstract API](https://taofai.com/resources/abstract-api) — 每个 API 均有永久免费层：邮箱验证与电话验证注册送 100 次请求，IP 地理位置注册送 1,000 次请求… · 需邮箱验证码
 - [Google Cloud Conversational Agents](https://taofai.com/resources/google-conversational-agents) — 新用户免费试用额度：Conversational Agents (Flows) $600…
+- [Sybil](https://taofai.com/resources/sybil) — 2027-01-01 太平洋时间 09:00（北京时间 2027-01-02 01:00）前全部开源模型推理免费… · 需绑卡
 
 ## eSIM 与境外号码
 
