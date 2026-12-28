@@ -1,20 +1,20 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **807 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **813 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-27
+- 最近同步：2026-12-28
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（27）
 - 免费服务器与 VPS Free Servers & VPS（190）
-- 免费 API 额度 Free API Credits（308）
-- eSIM 与境外号码 eSIM & Global Numbers（42）
+- 免费 API 额度 Free API Credits（313）
+- eSIM 与境外号码 eSIM & Global Numbers（43）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
 
@@ -551,6 +551,11 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Abstract API](https://taofai.com/resources/abstract-api) — 每个 API 均有永久免费层：邮箱验证与电话验证注册送 100 次请求，IP 地理位置注册送 1,000 次请求… · 需邮箱验证码
 - [Google Cloud Conversational Agents](https://taofai.com/resources/google-conversational-agents) — 新用户免费试用额度：Conversational Agents (Flows) $600…
 - [Sybil](https://taofai.com/resources/sybil) — 2027-01-01 太平洋时间 09:00（北京时间 2027-01-02 01:00）前全部开源模型推理免费… · 需绑卡
+- [NoNewTab](https://taofai.com/resources/nonewtab) — 免费 MVP 档：1 个应用，每月 100 credits，免绑卡；同一套餐下所有应用共享 credits 池
+- [CheckAnySite](https://taofai.com/resources/checkanysite) — API 与 MCP 免费档：每月 100 credits，免绑卡…
+- [CiteRocket](https://taofai.com/resources/citerocket) — 新账号一次性 1,000 免费 credits，免绑卡；1 credit = 1 次读取（one read）
+- [OpenAdapter](https://taofai.com/resources/openadapter) — 免费档 $0 永久：每天 10 次请求、每月 200 次请求，覆盖 Freemium、Lite 与 Pro 层级模型，免绑卡…
+- [Pangolinfo](https://taofai.com/resources/pangolinfo) — 免费档每月 60 credits，免信用卡… · 需绑卡
 
 ## eSIM 与境外号码
 
@@ -596,6 +601,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Roamify 旅行 eSIM](https://taofai.com/resources/roamify) — 套餐 $0.47 起；不限量 1 天包 $1.47 起；意大利、荷兰 $0.97 起… · 需实名
 - [Textr eSIM](https://taofai.com/resources/textr-esim) — 按 GB 入门价（官网首页口径）：土耳其 $0.44/GB 起、香港 $0.56/GB 起、日本 $0.75/GB 起… · 需绑卡
 - [A1 克罗地亚预付费 eSIM](https://taofai.com/resources/a1-croatia-esim) — +385 克罗地亚真实号码，可打电话、收发短信验证码；3 欧元下单开通，激活后 3 欧元全额返还到账户余额 · 需绑卡
+- [Visible 免费试用](https://taofai.com/resources/visible-free-trial) — 15 天免费试用：Visible 基础套餐的无限数据、通话与短信，无限热点…
 
 ## 好价（限时优惠）
 
