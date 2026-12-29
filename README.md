@@ -1,20 +1,20 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **813 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **827 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-28
+- 最近同步：2026-12-29
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（27）
-- 免费服务器与 VPS Free Servers & VPS（190）
-- 免费 API 额度 Free API Credits（313）
-- eSIM 与境外号码 eSIM & Global Numbers（43）
+- 免费服务器与 VPS Free Servers & VPS（191）
+- 免费 API 额度 Free API Credits（316）
+- eSIM 与境外号码 eSIM & Global Numbers（53）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
 
@@ -240,6 +240,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [YugabyteDB Aeon Serverless](https://taofai.com/resources/yugabyte-aeon-serverless) — Serverless Postgres 免费额度：2 vCPU、16 GiB RAM、100 GiB 存储（账号级共享… · 需绑卡
 - [Simular Box](https://taofai.com/resources/simular-box) — 免费一次性 5,000 积分（分 3,000＋2,000 两笔发放，各笔有效期 30 天…
 - [Grok for Startups](https://taofai.com/resources/grok-startups) — 申请制 credit grant（额度授予）：同一份额度余额通用于 Grok、Grok Bot…
+- [ZexaHosting](https://taofai.com/resources/zexahosting) — 免费档：0.25 vCPU、256 MiB 内存、2 GiB 存储、1 Gbps、无限流量（公平使用）…
 
 ## 免费 API 额度
 
@@ -353,7 +354,6 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Rime](https://taofai.com/resources/rime) — Free 档每月 $50 用量额度（覆盖 Prism、Mist v3、Coda v2、Rime STT） · 需邮箱验证码
 - [OpenAI API](https://taofai.com/resources/openai-api) — 无公开免费档、无新户试用金；数据共享每日免费 token：Build 组织第一组模型每日 25 万、第二组每日 250 万… · 需绑卡
 - [Cursor](https://taofai.com/resources/cursor) — 免费档 Limited agent requests＋Limited Chat requests（官方未公布具体次数）… · 需绑卡
-- [Inception Labs（Mercury）](https://taofai.com/resources/inception-labs) — 新账号一次性 100M（1 亿）免费 tokens，全模型共享；免费档限速 1,000 请求/分钟… · 需绑卡
 - [fal.ai](https://taofai.com/resources/fal-ai) — 个人新账号无官方标准赠送额度；Startup Program 审核通过 $1,000 起、最高 $5,000… · 需绑卡
 - [Manus](https://taofai.com/resources/manus) — 每日刷新 credits 300（登录领取，00:00 UTC 重置，不累积、仅当天有效）… · 需绑卡
 - [Hyperbrowser](https://taofai.com/resources/hyperbrowser) — 免费档含 5,000 credits（1,000 credits = $1 用量）
@@ -556,6 +556,10 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [CiteRocket](https://taofai.com/resources/citerocket) — 新账号一次性 1,000 免费 credits，免绑卡；1 credit = 1 次读取（one read）
 - [OpenAdapter](https://taofai.com/resources/openadapter) — 免费档 $0 永久：每天 10 次请求、每月 200 次请求，覆盖 Freemium、Lite 与 Pro 层级模型，免绑卡…
 - [Pangolinfo](https://taofai.com/resources/pangolinfo) — 免费档每月 60 credits，免信用卡… · 需绑卡
+- [IPWho](https://taofai.com/resources/ipwho) — 免费档：每天 2,000 次查询，16 个全球数据中心，全功能开放，无技术支持；反复超限需升级付费档
+- [HyJobs](https://taofai.com/resources/hyjobs) — 免费档：每月 500 条职位（每返回一条计 1，重复返回也计）、每月 100 次 API 调用、每次最多 10 条… · 需绑卡
+- [MailPeel](https://taofai.com/resources/mailpeel) — 免费档：每月 50 封邮件解析，免绑卡（官网首页明示 50 emails a month free. No card neede… · 需邮箱验证码
+- [Valinvo](https://taofai.com/resources/valinvo) — 免费档：每月 100 份文档（领免费 Key 后，含邮件支持）；无 Key 试用每天 2 份；全格式开放、无开通费 · 需绑卡
 
 ## eSIM 与境外号码
 
@@ -602,6 +606,16 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Textr eSIM](https://taofai.com/resources/textr-esim) — 按 GB 入门价（官网首页口径）：土耳其 $0.44/GB 起、香港 $0.56/GB 起、日本 $0.75/GB 起… · 需绑卡
 - [A1 克罗地亚预付费 eSIM](https://taofai.com/resources/a1-croatia-esim) — +385 克罗地亚真实号码，可打电话、收发短信验证码；3 欧元下单开通，激活后 3 欧元全额返还到账户余额 · 需绑卡
 - [Visible 免费试用](https://taofai.com/resources/visible-free-trial) — 15 天免费试用：Visible 基础套餐的无限数据、通话与短信，无限热点…
+- [1PSIM 美国电话卡](https://taofai.com/resources/1psim) — 年包 $30/12 个月（折合 $2.50/月）；eSIM 或实体 SIM；含 Wi-Fi 通话，无激活费 · 付费
+- [RedPocket 美国电话卡](https://taofai.com/resources/redpocket) — 年包每月 $5 起（12 个月一次付清）；月付与年包均可选 eSIM · 付费
+- [2degrees 新西兰电话卡](https://taofai.com/resources/2degrees) — 最低档预付套餐 NZ$8/月；SIM 卡免费寄送，结账可选 eSIM · 付费
+- [One NZ 新西兰电话卡](https://taofai.com/resources/one-nz) — 入门档 Starter Prepay NZ$10/月；Rollover 档 NZ$18–30/月… · 付费
+- [Elisa 芬兰电话卡](https://taofai.com/resources/elisa-fi) — 预付起始包含 €6 话费；预付 eSIM 可在官网直接购买开通 · 付费
+- [amaysim 澳洲电话卡](https://taofai.com/resources/amaysim) — As You Go 按量付费 A$15 起；余额 365 天有效；数据 5c/MB · 需绑卡
+- [Lebara 英国电话卡](https://taofai.com/resources/lebara-uk) — 套餐 £5/30 天起；无信用审查；实体 SIM 为主，eSIM 有限制 · 需实名
+- [Skinny 新西兰电话卡](https://taofai.com/resources/skinny) — 套餐 NZ$13/4 周起；支持 eSIM（二维码开通） · 需实名
+- [Three 英国电话卡](https://taofai.com/resources/three-uk) — Data Pack £10/月起；PAYG 标准资费 35p/分钟、15p/短信、10p/MB；支持 PAYG eSIM · 需实名
+- [Vodafone 德国电话卡](https://taofai.com/resources/vodafone-de) — CallYa Classic €0 月租；9 欧分/分钟或短信、3 欧分/MB；SIM/eSIM €0 · 需实名
 
 ## 好价（限时优惠）
 
