@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **827 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **838 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-29
+- 最近同步：2026-12-30
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（27）
-- 免费服务器与 VPS Free Servers & VPS（191）
-- 免费 API 额度 Free API Credits（316）
+- 免费服务器与 VPS Free Servers & VPS（193）
+- 免费 API 额度 Free API Credits（321）
 - eSIM 与境外号码 eSIM & Global Numbers（53）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -241,6 +241,8 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [Simular Box](https://taofai.com/resources/simular-box) — 免费一次性 5,000 积分（分 3,000＋2,000 两笔发放，各笔有效期 30 天…
 - [Grok for Startups](https://taofai.com/resources/grok-startups) — 申请制 credit grant（额度授予）：同一份额度余额通用于 Grok、Grok Bot…
 - [ZexaHosting](https://taofai.com/resources/zexahosting) — 免费档：0.25 vCPU、256 MiB 内存、2 GiB 存储、1 Gbps、无限流量（公平使用）…
+- [MoorHost](https://taofai.com/resources/moorhost) — Free 计划：每月 $5 用量额度、每服务 512MB 内存、1 人协作（官方定价页口径） · 需绑卡
+- [Grok for Builders](https://taofai.com/resources/grok-builders) — 入选权益：Ultra 订阅（计划成员人人有）、新功能与新模型早期访问、与 Grok 团队的直达反馈渠道…
 
 ## 免费 API 额度
 
@@ -560,6 +562,11 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [HyJobs](https://taofai.com/resources/hyjobs) — 免费档：每月 500 条职位（每返回一条计 1，重复返回也计）、每月 100 次 API 调用、每次最多 10 条… · 需绑卡
 - [MailPeel](https://taofai.com/resources/mailpeel) — 免费档：每月 50 封邮件解析，免绑卡（官网首页明示 50 emails a month free. No card neede… · 需邮箱验证码
 - [Valinvo](https://taofai.com/resources/valinvo) — 免费档：每月 100 份文档（领免费 Key 后，含邮件支持）；无 Key 试用每天 2 份；全格式开放、无开通费 · 需绑卡
+- [Logits 创业计划](https://taofai.com/resources/logits-startups) — 三档：①融资 <$500K＋有上线产品与用户：免费 $1,000＋匹配最高 $4,000…
+- [Vercel Token Pass Egern 小组件](https://taofai.com/resources/egern-vercel-token-pass) — 开源免费（MIT）；显示 Token Pass 5 小时窗口＋每月额度两档（已用百分比、金额明细、剩余、重置倒计时）…
+- [阿里云 Model Studio 免费额度（国际版）](https://taofai.com/resources/alibaba-model-studio-intl) — 新用户首次开通自动发放各模型免费额度（官方文档口径，常见为每模型 1,000,000 Token）；仅覆盖实时推理调用…
+- [Rollbar](https://taofai.com/resources/rollbar) — Free 档 $0：每月 5,000 occurrences（错误事件）＋1,000 次会话回放（sessions/replay…
+- [Linear](https://taofai.com/resources/linear) — Free 档 $0：成员不限量（Unlimited members）、2 个团队、250 个 issue… · 需邮箱验证码
 
 ## eSIM 与境外号码
 
