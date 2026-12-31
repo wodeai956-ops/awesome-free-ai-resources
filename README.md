@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **838 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **842 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2026-12-30
+- 最近同步：2026-12-31
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（27）
-- 免费服务器与 VPS Free Servers & VPS（193）
-- 免费 API 额度 Free API Credits（321）
+- 免费服务器与 VPS Free Servers & VPS（195）
+- 免费 API 额度 Free API Credits（322）
 - eSIM 与境外号码 eSIM & Global Numbers（53）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -243,6 +243,8 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [ZexaHosting](https://taofai.com/resources/zexahosting) — 免费档：0.25 vCPU、256 MiB 内存、2 GiB 存储、1 Gbps、无限流量（公平使用）…
 - [MoorHost](https://taofai.com/resources/moorhost) — Free 计划：每月 $5 用量额度、每服务 512MB 内存、1 人协作（官方定价页口径） · 需绑卡
 - [Grok for Builders](https://taofai.com/resources/grok-builders) — 入选权益：Ultra 订阅（计划成员人人有）、新功能与新模型早期访问、与 Grok 团队的直达反馈渠道…
+- [The Vibe Hosting](https://taofai.com/resources/the-vibe-hosting) — 免注册档每月 $0.90 额度（256MB 服务器常驻）；验手机档每月 $2.25 额度（512MB 常驻、最高 2GB 内存） · 需短信验证码
+- [Devsky](https://taofai.com/resources/devsky) — 每账号免费 1 台 small VM：4 vCPU / 8 GB RAM / 30 GB SSD · 需绑卡
 
 ## 免费 API 额度
 
@@ -567,6 +569,7 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [阿里云 Model Studio 免费额度（国际版）](https://taofai.com/resources/alibaba-model-studio-intl) — 新用户首次开通自动发放各模型免费额度（官方文档口径，常见为每模型 1,000,000 Token）；仅覆盖实时推理调用…
 - [Rollbar](https://taofai.com/resources/rollbar) — Free 档 $0：每月 5,000 occurrences（错误事件）＋1,000 次会话回放（sessions/replay…
 - [Linear](https://taofai.com/resources/linear) — Free 档 $0：成员不限量（Unlimited members）、2 个团队、250 个 issue… · 需邮箱验证码
+- [Hatchet](https://taofai.com/resources/hatchet) — 无卡档每天 2,000 次运行＋2,000 个事件；绑卡档每月 100 万次运行＋100 万个事件免费 · 需绑卡
 
 ## eSIM 与境外号码
 
