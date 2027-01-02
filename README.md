@@ -1,19 +1,19 @@
 # 免费资源清单 · Awesome Free AI & Cloud Resources
 
-免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **839 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
+免费服务器、免费 GPU、免费 AI API、免费工具与 eSIM 号卡——共 **845 条**，每条都经人工对照官方页面核实，标注额度、领取条件与核实日期。
 
 Free servers, free GPU, free AI API credits, tools and eSIM plans — every entry verified against the official page, with quota, conditions and verified date.
 
 - 完整版（可筛选、带申领步骤）：https://taofai.com/resources
 - 机器可读数据（给 AI 用）：https://taofai.com/data.json
 - 让 AI 直接帮你领：https://taofai.com/ai-prompts
-- 最近同步：2027-01-01
+- 最近同步：2027-01-02
 
 ## 目录
 
 - 免费 GPU 算力 Free GPU（27）
 - 免费服务器与 VPS Free Servers & VPS（193）
-- 免费 API 额度 Free API Credits（320）
+- 免费 API 额度 Free API Credits（326）
 - eSIM 与境外号码 eSIM & Global Numbers（53）
 
 > 本仓库由脚本从 [领了么](https://taofai.com) 的站内数据自动生成，每日同步，**不接受 PR**；发现错误请到站内条目页反馈，或邮件 zhi@muse.ai。每条的「核实日期」以站内详情页为准。
@@ -566,6 +566,12 @@ Free servers, free GPU, free AI API credits, tools and eSIM plans — every entr
 - [DAEX](https://taofai.com/resources/daex) — Free 档每月 500 credits：Small Linux 5 credits/小时（约 100 小时）… · 需绑卡
 - [Treg](https://taofai.com/resources/treg) — Free 档每月 10,000 次免费调用，每天上限 350 次、每小时 50 次（分类另有限额）；另有 $1 注册额度
 - [Groundsocial](https://taofai.com/resources/grounds) — 免费档一次性 100 credits；标准读取 1 credit/次、搜索 2 credits/次，失败调用自动退回
+- [Speechmatics](https://taofai.com/resources/speechmatics) — 新户注册赠 $100 credits（sign-up bonus） · 需绑卡
+- [CockroachDB Cloud](https://taofai.com/resources/cockroachdb) — 新 Cloud 组织 30 天免费试用，含 $400 credits · 需绑卡
+- [Azure SQL Database 免费档](https://taofai.com/resources/azure-sql-database) — 每订阅最多 10 个免费库；每库每月 100,000 vCore seconds、32 GB 数据、32 GB 备份存储 · 需绑卡
+- [Oriane](https://taofai.com/resources/oriane) — Free 档每月 10,000 credits
+- [60db](https://taofai.com/resources/60db) — Free 档每月 3,000 credits · 需绑卡
+- [MaviAPI](https://taofai.com/resources/maviapi) — 免费档每月 1,000 credits
 
 ## eSIM 与境外号码
 
